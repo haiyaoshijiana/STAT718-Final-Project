@@ -1,0 +1,9 @@
+scenario,paired_hits,NSR_wins,mean_cost_difference,mean_diagnostic_cost,mean_tau_fixed,mean_tau_oracle,mean_tau_NSR,mean_path_cost_difference
+n2000_d50_LowSignal,8,2,0.158,0.384,0.256,0.572,0.768,-0.226
+n2000_d50_HighSignal,8,0,4.928,0.784,9.984,9.36,1.568,4.144
+n2000_d200_LowSignal,8,0,1.743,1.632,1.536,1.568,3.264,0.111
+n2000_d200_HighSignal,8,0,7.285,2.32,9.984,9.984,4.64,4.965
+n10000_d50_LowSignal,8,3,0.3618,0.128,1.4976,1.248,1.248,0.2338
+n10000_d50_HighSignal,8,0,0.216,0.0768,0.4992,0.4368,0.7488,0.1392
+n10000_d200_LowSignal,8,0,0.1584,0.0768,0.4992,0.312,0.7488,0.0816
+n10000_d200_HighSignal,8,0,0.6634,0.1984,2.7456,2.808,1.9344,0.465

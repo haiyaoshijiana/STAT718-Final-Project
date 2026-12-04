@@ -1,0 +1,321 @@
+scenario,seed,method,hit,passes,restricted,diagnostic,tau,hit_diagnostic
+n2000_d50_LowSignal,601,SGD,False,,50.0,0.0,,
+n2000_d50_LowSignal,601,SVRG,True,7.352,7.352,0.0,,0.0
+n2000_d50_LowSignal,601,Tuned fixed,True,7.48,7.48,0.0,0.256,0.0
+n2000_d50_LowSignal,601,Grid oracle,True,6.224,6.224,0.0,0.768,0.0
+n2000_d50_LowSignal,601,Corrected NSR,True,6.608,6.608,0.384,0.768,0.384
+n2000_d50_LowSignal,602,SGD,False,,50.0,0.0,,
+n2000_d50_LowSignal,602,SVRG,True,5.904,5.904,0.0,,0.0
+n2000_d50_LowSignal,602,Tuned fixed,True,6.032,6.032,0.0,0.256,0.0
+n2000_d50_LowSignal,602,Grid oracle,True,6.032,6.032,0.0,0.256,0.0
+n2000_d50_LowSignal,602,Corrected NSR,True,6.544,6.544,0.384,0.768,0.384
+n2000_d50_LowSignal,603,SGD,False,,50.0,0.0,,
+n2000_d50_LowSignal,603,SVRG,True,5.712,5.712,0.0,,0.0
+n2000_d50_LowSignal,603,Tuned fixed,True,5.84,5.84,0.0,0.256,0.0
+n2000_d50_LowSignal,603,Grid oracle,True,5.84,5.84,0.0,0.256,0.0
+n2000_d50_LowSignal,603,Corrected NSR,True,6.48,6.48,0.384,0.768,0.384
+n2000_d50_LowSignal,604,SGD,False,,50.0,0.0,,
+n2000_d50_LowSignal,604,SVRG,True,7.224,7.224,0.0,,0.0
+n2000_d50_LowSignal,604,Tuned fixed,True,6.352,6.352,0.0,0.256,0.0
+n2000_d50_LowSignal,604,Grid oracle,True,6.16,6.16,0.0,0.512,0.0
+n2000_d50_LowSignal,604,Corrected NSR,True,6.736,6.736,0.384,0.768,0.384
+n2000_d50_LowSignal,605,SGD,False,,50.0,0.0,,
+n2000_d50_LowSignal,605,SVRG,True,7.224,7.224,0.0,,0.0
+n2000_d50_LowSignal,605,Tuned fixed,True,6.352,6.352,0.0,0.256,0.0
+n2000_d50_LowSignal,605,Grid oracle,True,6.288,6.288,0.0,0.768,0.0
+n2000_d50_LowSignal,605,Corrected NSR,True,6.672,6.672,0.384,0.768,0.384
+n2000_d50_LowSignal,606,SGD,False,,50.0,0.0,,
+n2000_d50_LowSignal,606,SVRG,True,7.224,7.224,0.0,,0.0
+n2000_d50_LowSignal,606,Tuned fixed,True,6.352,6.352,0.0,0.256,0.0
+n2000_d50_LowSignal,606,Grid oracle,True,6.224,6.224,0.0,0.768,0.0
+n2000_d50_LowSignal,606,Corrected NSR,True,6.608,6.608,0.384,0.768,0.384
+n2000_d50_LowSignal,607,SGD,False,,50.0,0.0,,
+n2000_d50_LowSignal,607,SVRG,True,7.416,7.416,0.0,,0.0
+n2000_d50_LowSignal,607,Tuned fixed,True,7.544,7.544,0.0,0.256,0.0
+n2000_d50_LowSignal,607,Grid oracle,True,6.384,6.384,0.0,0.992,0.0
+n2000_d50_LowSignal,607,Corrected NSR,True,6.864,6.864,0.384,0.768,0.384
+n2000_d50_LowSignal,608,SGD,False,,50.0,0.0,,
+n2000_d50_LowSignal,608,SVRG,True,7.288,7.288,0.0,,0.0
+n2000_d50_LowSignal,608,Tuned fixed,True,5.904,5.904,0.0,0.256,0.0
+n2000_d50_LowSignal,608,Grid oracle,True,5.904,5.904,0.0,0.256,0.0
+n2000_d50_LowSignal,608,Corrected NSR,True,6.608,6.608,0.384,0.768,0.384
+n2000_d50_HighSignal,601,SGD,False,,50.0,0.0,,
+n2000_d50_HighSignal,601,SVRG,True,23.488,23.488,0.0,,0.0
+n2000_d50_HighSignal,601,Tuned fixed,True,18.36,18.36,0.0,9.984,0.0
+n2000_d50_HighSignal,601,Grid oracle,True,18.36,18.36,0.0,9.984,0.0
+n2000_d50_HighSignal,601,Corrected NSR,True,23.128,23.128,0.64,1.28,0.64
+n2000_d50_HighSignal,602,SGD,False,,50.0,0.0,,
+n2000_d50_HighSignal,602,SVRG,True,23.488,23.488,0.0,,0.0
+n2000_d50_HighSignal,602,Tuned fixed,True,17.464,17.464,0.0,9.984,0.0
+n2000_d50_HighSignal,602,Grid oracle,True,17.464,17.464,0.0,9.984,0.0
+n2000_d50_HighSignal,602,Corrected NSR,True,23.192,23.192,0.896,1.792,0.896
+n2000_d50_HighSignal,603,SGD,False,,50.0,0.0,,
+n2000_d50_HighSignal,603,SVRG,True,23.232,23.232,0.0,,0.0
+n2000_d50_HighSignal,603,Tuned fixed,True,17.592,17.592,0.0,9.984,0.0
+n2000_d50_HighSignal,603,Grid oracle,True,17.592,17.592,0.0,9.984,0.0
+n2000_d50_HighSignal,603,Corrected NSR,True,23.0,23.0,0.64,1.28,0.64
+n2000_d50_HighSignal,604,SGD,False,,50.0,0.0,,
+n2000_d50_HighSignal,604,SVRG,True,23.296,23.296,0.0,,0.0
+n2000_d50_HighSignal,604,Tuned fixed,True,20.512,20.512,0.0,9.984,0.0
+n2000_d50_HighSignal,604,Grid oracle,True,20.232,20.232,0.0,4.992,0.0
+n2000_d50_HighSignal,604,Corrected NSR,True,23.64,23.64,1.152,2.304,1.152
+n2000_d50_HighSignal,605,SGD,False,,50.0,0.0,,
+n2000_d50_HighSignal,605,SVRG,True,23.36,23.36,0.0,,0.0
+n2000_d50_HighSignal,605,Tuned fixed,True,18.616,18.616,0.0,9.984,0.0
+n2000_d50_HighSignal,605,Grid oracle,True,18.616,18.616,0.0,9.984,0.0
+n2000_d50_HighSignal,605,Corrected NSR,True,23.384,23.384,0.896,1.792,0.896
+n2000_d50_HighSignal,606,SGD,False,,50.0,0.0,,
+n2000_d50_HighSignal,606,SVRG,True,23.488,23.488,0.0,,0.0
+n2000_d50_HighSignal,606,Tuned fixed,True,17.208,17.208,0.0,9.984,0.0
+n2000_d50_HighSignal,606,Grid oracle,True,17.208,17.208,0.0,9.984,0.0
+n2000_d50_HighSignal,606,Corrected NSR,True,23.192,23.192,0.768,1.536,0.768
+n2000_d50_HighSignal,607,SGD,False,,50.0,0.0,,
+n2000_d50_HighSignal,607,SVRG,True,23.424,23.424,0.0,,0.0
+n2000_d50_HighSignal,607,Tuned fixed,True,19.064,19.064,0.0,9.984,0.0
+n2000_d50_HighSignal,607,Grid oracle,True,19.064,19.064,0.0,9.984,0.0
+n2000_d50_HighSignal,607,Corrected NSR,True,23.192,23.192,0.768,1.536,0.768
+n2000_d50_HighSignal,608,SGD,False,,50.0,0.0,,
+n2000_d50_HighSignal,608,SVRG,True,23.296,23.296,0.0,,0.0
+n2000_d50_HighSignal,608,Tuned fixed,True,18.424,18.424,0.0,9.984,0.0
+n2000_d50_HighSignal,608,Grid oracle,True,18.424,18.424,0.0,9.984,0.0
+n2000_d50_HighSignal,608,Corrected NSR,True,23.936,23.936,0.512,1.024,0.512
+n2000_d200_LowSignal,601,SGD,False,,50.0,0.0,,
+n2000_d200_LowSignal,601,SVRG,True,10.72,10.72,0.0,,0.0
+n2000_d200_LowSignal,601,Tuned fixed,True,9.72,9.72,0.0,1.536,0.0
+n2000_d200_LowSignal,601,Grid oracle,True,9.72,9.72,0.0,1.536,0.0
+n2000_d200_LowSignal,601,Corrected NSR,True,10.808,10.808,0.896,1.792,0.896
+n2000_d200_LowSignal,602,SGD,False,,50.0,0.0,,
+n2000_d200_LowSignal,602,SVRG,True,10.528,10.528,0.0,,0.0
+n2000_d200_LowSignal,602,Tuned fixed,True,9.912,9.912,0.0,1.536,0.0
+n2000_d200_LowSignal,602,Grid oracle,True,9.656,9.656,0.0,1.28,0.0
+n2000_d200_LowSignal,602,Corrected NSR,True,15.16,15.16,2.56,5.12,2.56
+n2000_d200_LowSignal,603,SGD,False,,50.0,0.0,,
+n2000_d200_LowSignal,603,SVRG,True,10.656,10.656,0.0,,0.0
+n2000_d200_LowSignal,603,Tuned fixed,True,11.744,11.744,0.0,1.536,0.0
+n2000_d200_LowSignal,603,Grid oracle,True,10.552,10.552,0.0,2.56,0.0
+n2000_d200_LowSignal,603,Corrected NSR,True,11.832,11.832,1.28,2.56,1.28
+n2000_d200_LowSignal,604,SGD,False,,50.0,0.0,,
+n2000_d200_LowSignal,604,SVRG,True,10.72,10.72,0.0,,0.0
+n2000_d200_LowSignal,604,Tuned fixed,True,11.808,11.808,0.0,1.536,0.0
+n2000_d200_LowSignal,604,Grid oracle,True,10.232,10.232,0.0,1.792,0.0
+n2000_d200_LowSignal,604,Corrected NSR,True,13.496,13.496,1.92,3.84,1.92
+n2000_d200_LowSignal,605,SGD,False,,50.0,0.0,,
+n2000_d200_LowSignal,605,SVRG,True,10.912,10.912,0.0,,0.0
+n2000_d200_LowSignal,605,Tuned fixed,True,11.744,11.744,0.0,1.536,0.0
+n2000_d200_LowSignal,605,Grid oracle,True,10.168,10.168,0.0,1.792,0.0
+n2000_d200_LowSignal,605,Corrected NSR,True,13.816,13.816,2.048,4.096,2.048
+n2000_d200_LowSignal,606,SGD,False,,50.0,0.0,,
+n2000_d200_LowSignal,606,SVRG,True,10.72,10.72,0.0,,0.0
+n2000_d200_LowSignal,606,Tuned fixed,True,11.808,11.808,0.0,1.536,0.0
+n2000_d200_LowSignal,606,Grid oracle,True,10.784,10.784,0.0,0.256,0.0
+n2000_d200_LowSignal,606,Corrected NSR,True,12.28,12.28,1.152,2.304,1.152
+n2000_d200_LowSignal,607,SGD,False,,50.0,0.0,,
+n2000_d200_LowSignal,607,SVRG,True,10.784,10.784,0.0,,0.0
+n2000_d200_LowSignal,607,Tuned fixed,True,11.872,11.872,0.0,1.536,0.0
+n2000_d200_LowSignal,607,Grid oracle,True,10.616,10.616,0.0,2.048,0.0
+n2000_d200_LowSignal,607,Corrected NSR,True,14.136,14.136,2.176,4.352,2.176
+n2000_d200_LowSignal,608,SGD,False,,50.0,0.0,,
+n2000_d200_LowSignal,608,SVRG,True,10.656,10.656,0.0,,0.0
+n2000_d200_LowSignal,608,Tuned fixed,True,9.976,9.976,0.0,1.536,0.0
+n2000_d200_LowSignal,608,Grid oracle,True,9.912,9.912,0.0,1.28,0.0
+n2000_d200_LowSignal,608,Corrected NSR,True,11.0,11.0,1.024,2.048,1.024
+n2000_d200_HighSignal,601,SGD,False,,50.0,0.0,,
+n2000_d200_HighSignal,601,SVRG,True,35.232,35.232,0.0,,0.0
+n2000_d200_HighSignal,601,Tuned fixed,True,26.864,26.864,0.0,9.984,0.0
+n2000_d200_HighSignal,601,Grid oracle,True,26.864,26.864,0.0,9.984,0.0
+n2000_d200_HighSignal,601,Corrected NSR,True,34.472,34.472,2.688,5.376,2.688
+n2000_d200_HighSignal,602,SGD,False,,50.0,0.0,,
+n2000_d200_HighSignal,602,SVRG,True,34.848,34.848,0.0,,0.0
+n2000_d200_HighSignal,602,Tuned fixed,True,26.928,26.928,0.0,9.984,0.0
+n2000_d200_HighSignal,602,Grid oracle,True,26.928,26.928,0.0,9.984,0.0
+n2000_d200_HighSignal,602,Corrected NSR,True,33.536,33.536,3.2,6.4,3.2
+n2000_d200_HighSignal,603,SGD,False,,50.0,0.0,,
+n2000_d200_HighSignal,603,SVRG,True,35.04,35.04,0.0,,0.0
+n2000_d200_HighSignal,603,Tuned fixed,True,27.248,27.248,0.0,9.984,0.0
+n2000_d200_HighSignal,603,Grid oracle,True,27.248,27.248,0.0,9.984,0.0
+n2000_d200_HighSignal,603,Corrected NSR,True,34.704,34.704,1.664,3.328,1.664
+n2000_d200_HighSignal,604,SGD,False,,50.0,0.0,,
+n2000_d200_HighSignal,604,SVRG,True,35.04,35.04,0.0,,0.0
+n2000_d200_HighSignal,604,Tuned fixed,True,27.376,27.376,0.0,9.984,0.0
+n2000_d200_HighSignal,604,Grid oracle,True,27.376,27.376,0.0,9.984,0.0
+n2000_d200_HighSignal,604,Corrected NSR,True,35.024,35.024,1.792,3.584,1.792
+n2000_d200_HighSignal,605,SGD,False,,50.0,0.0,,
+n2000_d200_HighSignal,605,SVRG,True,35.168,35.168,0.0,,0.0
+n2000_d200_HighSignal,605,Tuned fixed,True,26.48,26.48,0.0,9.984,0.0
+n2000_d200_HighSignal,605,Grid oracle,True,26.48,26.48,0.0,9.984,0.0
+n2000_d200_HighSignal,605,Corrected NSR,True,34.344,34.344,2.432,4.864,2.432
+n2000_d200_HighSignal,606,SGD,False,,50.0,0.0,,
+n2000_d200_HighSignal,606,SVRG,True,34.976,34.976,0.0,,0.0
+n2000_d200_HighSignal,606,Tuned fixed,True,26.992,26.992,0.0,9.984,0.0
+n2000_d200_HighSignal,606,Grid oracle,True,26.992,26.992,0.0,9.984,0.0
+n2000_d200_HighSignal,606,Corrected NSR,True,34.704,34.704,1.408,2.816,1.408
+n2000_d200_HighSignal,607,SGD,False,,50.0,0.0,,
+n2000_d200_HighSignal,607,SVRG,True,35.168,35.168,0.0,,0.0
+n2000_d200_HighSignal,607,Tuned fixed,True,26.864,26.864,0.0,9.984,0.0
+n2000_d200_HighSignal,607,Grid oracle,True,26.864,26.864,0.0,9.984,0.0
+n2000_d200_HighSignal,607,Corrected NSR,True,34.216,34.216,2.432,4.864,2.432
+n2000_d200_HighSignal,608,SGD,False,,50.0,0.0,,
+n2000_d200_HighSignal,608,SVRG,True,35.232,35.232,0.0,,0.0
+n2000_d200_HighSignal,608,Tuned fixed,True,27.12,27.12,0.0,9.984,0.0
+n2000_d200_HighSignal,608,Grid oracle,True,27.12,27.12,0.0,9.984,0.0
+n2000_d200_HighSignal,608,Corrected NSR,True,33.152,33.152,2.944,5.888,2.944
+n10000_d50_LowSignal,601,SGD,False,,50.0,0.0,,
+n10000_d50_LowSignal,601,SVRG,True,4.4576,4.4576,0.0,,0.0
+n10000_d50_LowSignal,601,Tuned fixed,True,3.1248,3.1248,0.0,1.4976,0.0
+n10000_d50_LowSignal,601,Grid oracle,True,3.1248,3.1248,0.0,1.4976,0.0
+n10000_d50_LowSignal,601,Corrected NSR,True,3.2528,3.2528,0.1024,0.9984,0.1024
+n10000_d50_LowSignal,602,SGD,False,,50.0,0.0,,
+n10000_d50_LowSignal,602,SVRG,True,4.432,4.432,0.0,,0.0
+n10000_d50_LowSignal,602,Tuned fixed,True,3.2656,3.2656,0.0,1.4976,0.0
+n10000_d50_LowSignal,602,Grid oracle,True,3.0672,3.0672,0.0,1.248,0.0
+n10000_d50_LowSignal,602,Corrected NSR,True,3.1952,3.1952,0.128,1.248,0.128
+n10000_d50_LowSignal,603,SGD,False,,50.0,0.0,,
+n10000_d50_LowSignal,603,SVRG,True,4.4832,4.4832,0.0,,0.0
+n10000_d50_LowSignal,603,Tuned fixed,True,3.112,3.112,0.0,1.4976,0.0
+n10000_d50_LowSignal,603,Grid oracle,True,3.112,3.112,0.0,1.4976,0.0
+n10000_d50_LowSignal,603,Corrected NSR,True,4.912,4.912,0.0768,0.7488,0.0768
+n10000_d50_LowSignal,604,SGD,False,,50.0,0.0,,
+n10000_d50_LowSignal,604,SVRG,True,4.4576,4.4576,0.0,,0.0
+n10000_d50_LowSignal,604,Tuned fixed,True,3.2144,3.2144,0.0,1.4976,0.0
+n10000_d50_LowSignal,604,Grid oracle,True,3.0096,3.0096,0.0,0.9984,0.0
+n10000_d50_LowSignal,604,Corrected NSR,True,3.112,3.112,0.1024,0.9984,0.1024
+n10000_d50_LowSignal,605,SGD,False,,50.0,0.0,,
+n10000_d50_LowSignal,605,SVRG,True,4.4576,4.4576,0.0,,0.0
+n10000_d50_LowSignal,605,Tuned fixed,True,3.1504,3.1504,0.0,1.4976,0.0
+n10000_d50_LowSignal,605,Grid oracle,True,3.08,3.08,0.0,1.248,0.0
+n10000_d50_LowSignal,605,Corrected NSR,True,3.7392,3.7392,0.2048,1.9968,0.2048
+n10000_d50_LowSignal,606,SGD,False,,50.0,0.0,,
+n10000_d50_LowSignal,606,SVRG,True,4.432,4.432,0.0,,0.0
+n10000_d50_LowSignal,606,Tuned fixed,True,3.1504,3.1504,0.0,1.4976,0.0
+n10000_d50_LowSignal,606,Grid oracle,True,2.9776,2.9776,0.0,1.248,0.0
+n10000_d50_LowSignal,606,Corrected NSR,True,3.4,3.4,0.1792,1.7472,0.1792
+n10000_d50_LowSignal,607,SGD,False,,50.0,0.0,,
+n10000_d50_LowSignal,607,SVRG,True,4.4448,4.4448,0.0,,0.0
+n10000_d50_LowSignal,607,Tuned fixed,True,3.2656,3.2656,0.0,1.4976,0.0
+n10000_d50_LowSignal,607,Grid oracle,True,3.2144,3.2144,0.0,0.9984,0.0
+n10000_d50_LowSignal,607,Corrected NSR,True,3.5792,3.5792,0.128,1.248,0.128
+n10000_d50_LowSignal,608,SGD,False,,50.0,0.0,,
+n10000_d50_LowSignal,608,SVRG,True,4.4448,4.4448,0.0,,0.0
+n10000_d50_LowSignal,608,Tuned fixed,True,3.1376,3.1376,0.0,1.4976,0.0
+n10000_d50_LowSignal,608,Grid oracle,True,2.9904,2.9904,0.0,1.248,0.0
+n10000_d50_LowSignal,608,Corrected NSR,True,3.1248,3.1248,0.1024,0.9984,0.1024
+n10000_d50_HighSignal,601,SGD,False,,50.0,0.0,,
+n10000_d50_HighSignal,601,SVRG,True,7.1984,7.1984,0.0,,0.0
+n10000_d50_HighSignal,601,Tuned fixed,True,5.1104,5.1104,0.0,0.4992,0.0
+n10000_d50_HighSignal,601,Grid oracle,True,5.1104,5.1104,0.0,0.4992,0.0
+n10000_d50_HighSignal,601,Corrected NSR,True,5.296,5.296,0.0768,0.7488,0.0768
+n10000_d50_HighSignal,602,SGD,False,,50.0,0.0,,
+n10000_d50_HighSignal,602,SVRG,True,7.1984,7.1984,0.0,,0.0
+n10000_d50_HighSignal,602,Tuned fixed,True,5.0208,5.0208,0.0,0.4992,0.0
+n10000_d50_HighSignal,602,Grid oracle,True,4.848,4.848,0.0,0.2496,0.0
+n10000_d50_HighSignal,602,Corrected NSR,True,5.2704,5.2704,0.0768,0.7488,0.0768
+n10000_d50_HighSignal,603,SGD,False,,50.0,0.0,,
+n10000_d50_HighSignal,603,SVRG,True,7.224,7.224,0.0,,0.0
+n10000_d50_HighSignal,603,Tuned fixed,True,4.9952,4.9952,0.0,0.4992,0.0
+n10000_d50_HighSignal,603,Grid oracle,True,4.9952,4.9952,0.0,0.4992,0.0
+n10000_d50_HighSignal,603,Corrected NSR,True,5.2064,5.2064,0.0768,0.7488,0.0768
+n10000_d50_HighSignal,604,SGD,False,,50.0,0.0,,
+n10000_d50_HighSignal,604,SVRG,True,7.1472,7.1472,0.0,,0.0
+n10000_d50_HighSignal,604,Tuned fixed,True,5.072,5.072,0.0,0.4992,0.0
+n10000_d50_HighSignal,604,Grid oracle,True,5.072,5.072,0.0,0.4992,0.0
+n10000_d50_HighSignal,604,Corrected NSR,True,5.296,5.296,0.0768,0.7488,0.0768
+n10000_d50_HighSignal,605,SGD,False,,50.0,0.0,,
+n10000_d50_HighSignal,605,SVRG,True,7.1856,7.1856,0.0,,0.0
+n10000_d50_HighSignal,605,Tuned fixed,True,5.1232,5.1232,0.0,0.4992,0.0
+n10000_d50_HighSignal,605,Grid oracle,True,5.1232,5.1232,0.0,0.4992,0.0
+n10000_d50_HighSignal,605,Corrected NSR,True,5.3344,5.3344,0.0768,0.7488,0.0768
+n10000_d50_HighSignal,606,SGD,False,,50.0,0.0,,
+n10000_d50_HighSignal,606,SVRG,True,7.16,7.16,0.0,,0.0
+n10000_d50_HighSignal,606,Tuned fixed,True,5.0592,5.0592,0.0,0.4992,0.0
+n10000_d50_HighSignal,606,Grid oracle,True,5.0592,5.0592,0.0,0.4992,0.0
+n10000_d50_HighSignal,606,Corrected NSR,True,5.2576,5.2576,0.0768,0.7488,0.0768
+n10000_d50_HighSignal,607,SGD,False,,50.0,0.0,,
+n10000_d50_HighSignal,607,SVRG,True,7.16,7.16,0.0,,0.0
+n10000_d50_HighSignal,607,Tuned fixed,True,5.1488,5.1488,0.0,0.4992,0.0
+n10000_d50_HighSignal,607,Grid oracle,True,5.1488,5.1488,0.0,0.4992,0.0
+n10000_d50_HighSignal,607,Corrected NSR,True,5.3088,5.3088,0.0768,0.7488,0.0768
+n10000_d50_HighSignal,608,SGD,False,,50.0,0.0,,
+n10000_d50_HighSignal,608,SVRG,True,7.1472,7.1472,0.0,,0.0
+n10000_d50_HighSignal,608,Tuned fixed,True,4.8928,4.8928,0.0,0.4992,0.0
+n10000_d50_HighSignal,608,Grid oracle,True,4.7968,4.7968,0.0,0.2496,0.0
+n10000_d50_HighSignal,608,Corrected NSR,True,5.1808,5.1808,0.0768,0.7488,0.0768
+n10000_d200_LowSignal,601,SGD,False,,50.0,0.0,,
+n10000_d200_LowSignal,601,SVRG,True,5.5968,5.5968,0.0,,0.0
+n10000_d200_LowSignal,601,Tuned fixed,True,5.2384,5.2384,0.0,0.4992,0.0
+n10000_d200_LowSignal,601,Grid oracle,True,5.2064,5.2064,0.0,0.2496,0.0
+n10000_d200_LowSignal,601,Corrected NSR,True,5.3728,5.3728,0.0768,0.7488,0.0768
+n10000_d200_LowSignal,602,SGD,False,,50.0,0.0,,
+n10000_d200_LowSignal,602,SVRG,True,5.8656,5.8656,0.0,,0.0
+n10000_d200_LowSignal,602,Tuned fixed,True,5.2768,5.2768,0.0,0.4992,0.0
+n10000_d200_LowSignal,602,Grid oracle,True,5.2704,5.2704,0.0,0.2496,0.0
+n10000_d200_LowSignal,602,Corrected NSR,True,5.4496,5.4496,0.0768,0.7488,0.0768
+n10000_d200_LowSignal,603,SGD,False,,50.0,0.0,,
+n10000_d200_LowSignal,603,SVRG,True,5.7376,5.7376,0.0,,0.0
+n10000_d200_LowSignal,603,Tuned fixed,True,5.264,5.264,0.0,0.4992,0.0
+n10000_d200_LowSignal,603,Grid oracle,True,5.2576,5.2576,0.0,0.2496,0.0
+n10000_d200_LowSignal,603,Corrected NSR,True,5.4368,5.4368,0.0768,0.7488,0.0768
+n10000_d200_LowSignal,604,SGD,False,,50.0,0.0,,
+n10000_d200_LowSignal,604,SVRG,True,5.904,5.904,0.0,,0.0
+n10000_d200_LowSignal,604,Tuned fixed,True,5.2768,5.2768,0.0,0.4992,0.0
+n10000_d200_LowSignal,604,Grid oracle,True,5.2448,5.2448,0.0,0.2496,0.0
+n10000_d200_LowSignal,604,Corrected NSR,True,5.4496,5.4496,0.0768,0.7488,0.0768
+n10000_d200_LowSignal,605,SGD,False,,50.0,0.0,,
+n10000_d200_LowSignal,605,SVRG,True,6.0192,6.0192,0.0,,0.0
+n10000_d200_LowSignal,605,Tuned fixed,True,5.2384,5.2384,0.0,0.4992,0.0
+n10000_d200_LowSignal,605,Grid oracle,True,5.2384,5.2384,0.0,0.4992,0.0
+n10000_d200_LowSignal,605,Corrected NSR,True,5.424,5.424,0.0768,0.7488,0.0768
+n10000_d200_LowSignal,606,SGD,False,,50.0,0.0,,
+n10000_d200_LowSignal,606,SVRG,True,5.3664,5.3664,0.0,,0.0
+n10000_d200_LowSignal,606,Tuned fixed,True,5.2512,5.2512,0.0,0.4992,0.0
+n10000_d200_LowSignal,606,Grid oracle,True,5.232,5.232,0.0,0.2496,0.0
+n10000_d200_LowSignal,606,Corrected NSR,True,5.3984,5.3984,0.0768,0.7488,0.0768
+n10000_d200_LowSignal,607,SGD,False,,50.0,0.0,,
+n10000_d200_LowSignal,607,SVRG,True,5.5712,5.5712,0.0,,0.0
+n10000_d200_LowSignal,607,Tuned fixed,True,5.2896,5.2896,0.0,0.4992,0.0
+n10000_d200_LowSignal,607,Grid oracle,True,5.2576,5.2576,0.0,0.2496,0.0
+n10000_d200_LowSignal,607,Corrected NSR,True,5.4496,5.4496,0.0768,0.7488,0.0768
+n10000_d200_LowSignal,608,SGD,False,,50.0,0.0,,
+n10000_d200_LowSignal,608,SVRG,True,7.1216,7.1216,0.0,,0.0
+n10000_d200_LowSignal,608,Tuned fixed,True,5.3152,5.3152,0.0,0.4992,0.0
+n10000_d200_LowSignal,608,Grid oracle,True,5.3152,5.3152,0.0,0.4992,0.0
+n10000_d200_LowSignal,608,Corrected NSR,True,5.4368,5.4368,0.0768,0.7488,0.0768
+n10000_d200_HighSignal,601,SGD,False,,50.0,0.0,,
+n10000_d200_HighSignal,601,SVRG,True,10.1312,10.1312,0.0,,0.0
+n10000_d200_HighSignal,601,Tuned fixed,True,8.624,8.624,0.0,2.7456,0.0
+n10000_d200_HighSignal,601,Grid oracle,True,8.624,8.624,0.0,2.7456,0.0
+n10000_d200_HighSignal,601,Corrected NSR,True,9.1952,9.1952,0.1536,1.4976,0.1536
+n10000_d200_HighSignal,602,SGD,False,,50.0,0.0,,
+n10000_d200_HighSignal,602,SVRG,True,10.1696,10.1696,0.0,,0.0
+n10000_d200_HighSignal,602,Tuned fixed,True,8.5216,8.5216,0.0,2.7456,0.0
+n10000_d200_HighSignal,602,Grid oracle,True,8.5216,8.5216,0.0,2.7456,0.0
+n10000_d200_HighSignal,602,Corrected NSR,True,9.0928,9.0928,0.1024,0.9984,0.1024
+n10000_d200_HighSignal,603,SGD,False,,50.0,0.0,,
+n10000_d200_HighSignal,603,SVRG,True,10.144,10.144,0.0,,0.0
+n10000_d200_HighSignal,603,Tuned fixed,True,8.2528,8.2528,0.0,2.7456,0.0
+n10000_d200_HighSignal,603,Grid oracle,True,8.1056,8.1056,0.0,2.9952,0.0
+n10000_d200_HighSignal,603,Corrected NSR,True,9.208,9.208,0.1536,1.4976,0.1536
+n10000_d200_HighSignal,604,SGD,False,,50.0,0.0,,
+n10000_d200_HighSignal,604,SVRG,True,10.144,10.144,0.0,,0.0
+n10000_d200_HighSignal,604,Tuned fixed,True,8.496,8.496,0.0,2.7456,0.0
+n10000_d200_HighSignal,604,Grid oracle,True,8.4896,8.4896,0.0,2.496,0.0
+n10000_d200_HighSignal,604,Corrected NSR,True,8.8608,8.8608,0.3072,2.9952,0.3072
+n10000_d200_HighSignal,605,SGD,False,,50.0,0.0,,
+n10000_d200_HighSignal,605,SVRG,True,10.1184,10.1184,0.0,,0.0
+n10000_d200_HighSignal,605,Tuned fixed,True,8.432,8.432,0.0,2.7456,0.0
+n10000_d200_HighSignal,605,Grid oracle,True,8.272,8.272,0.0,2.9952,0.0
+n10000_d200_HighSignal,605,Corrected NSR,True,8.6816,8.6816,0.256,2.496,0.256
+n10000_d200_HighSignal,606,SGD,False,,50.0,0.0,,
+n10000_d200_HighSignal,606,SVRG,True,10.1056,10.1056,0.0,,0.0
+n10000_d200_HighSignal,606,Tuned fixed,True,8.2912,8.2912,0.0,2.7456,0.0
+n10000_d200_HighSignal,606,Grid oracle,True,8.2912,8.2912,0.0,2.7456,0.0
+n10000_d200_HighSignal,606,Corrected NSR,True,8.6688,8.6688,0.256,2.496,0.256
+n10000_d200_HighSignal,607,SGD,False,,50.0,0.0,,
+n10000_d200_HighSignal,607,SVRG,True,10.1312,10.1312,0.0,,0.0
+n10000_d200_HighSignal,607,Tuned fixed,True,8.2912,8.2912,0.0,2.7456,0.0
+n10000_d200_HighSignal,607,Grid oracle,True,8.208,8.208,0.0,2.9952,0.0
+n10000_d200_HighSignal,607,Corrected NSR,True,9.3424,9.3424,0.1792,1.7472,0.1792
+n10000_d200_HighSignal,608,SGD,False,,50.0,0.0,,
+n10000_d200_HighSignal,608,SVRG,True,10.1696,10.1696,0.0,,0.0
+n10000_d200_HighSignal,608,Tuned fixed,True,8.1248,8.1248,0.0,2.7456,0.0
+n10000_d200_HighSignal,608,Grid oracle,True,8.1248,8.1248,0.0,2.7456,0.0
+n10000_d200_HighSignal,608,Corrected NSR,True,9.2912,9.2912,0.1792,1.7472,0.1792

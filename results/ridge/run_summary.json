@@ -1,0 +1,28 @@
+{
+  "experiment": "ridge",
+  "evaluation_rows": 320,
+  "table_files": [
+    "tables/display_data_preview.csv",
+    "tables/display_settings.csv",
+    "tables/display_tuning.csv",
+    "tables/display_threshold_costs.csv",
+    "tables/display_cost.csv",
+    "tables/display_hits.csv",
+    "tables/settings.csv",
+    "tables/tuning_table.csv",
+    "tables/calibration_table.csv",
+    "tables/results.csv",
+    "tables/summary.csv",
+    "tables/paired.csv",
+    "tables/cost_table.csv",
+    "tables/hit_table.csv",
+    "tables/profile_table.csv",
+    "tables/data_preview.csv",
+    "tables/threshold_costs.csv"
+  ],
+  "figure_files": [
+    "figures/figure_01.png",
+    "figures/figure_02.png",
+    "figures/figure_03.png"
+  ]
+}

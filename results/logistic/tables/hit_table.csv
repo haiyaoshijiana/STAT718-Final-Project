@@ -1,0 +1,9 @@
+scenario,SGD,SVRG,Tuned fixed,Grid oracle,Corrected NSR
+n10000_d200_HighSignal,0,8,8,8,8
+n10000_d200_LowSignal,0,8,8,8,8
+n10000_d50_HighSignal,0,8,8,8,8
+n10000_d50_LowSignal,0,8,8,8,8
+n2000_d200_HighSignal,0,8,8,8,8
+n2000_d200_LowSignal,0,8,8,8,8
+n2000_d50_HighSignal,0,8,8,8,8
+n2000_d50_LowSignal,0,8,8,8,8

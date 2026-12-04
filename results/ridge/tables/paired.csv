@@ -1,0 +1,25 @@
+scenario,method,reference,paired_hits,wins,mean_difference
+n2000_d50_Lower,Corrected NSR,Tuned fixed,8,0,1.2280000000000002
+n2000_d50_Lower,Corrected NSR,Grid oracle,8,0,1.2620000000000002
+n2000_d50_Lower,Corrected NSR,SVRG,8,8,-2.5279999999999996
+n2000_d50_Higher,Corrected NSR,Tuned fixed,8,1,0.6129999999999999
+n2000_d50_Higher,Corrected NSR,Grid oracle,8,0,0.9219999999999998
+n2000_d50_Higher,Corrected NSR,SVRG,8,6,-0.7099999999999999
+n2000_d200_Lower,Corrected NSR,Tuned fixed,8,0,1.824
+n2000_d200_Lower,Corrected NSR,Grid oracle,8,0,1.824
+n2000_d200_Lower,Corrected NSR,SVRG,8,8,-5.384
+n2000_d200_Higher,Corrected NSR,Tuned fixed,8,0,0.7330000000000001
+n2000_d200_Higher,Corrected NSR,Grid oracle,8,0,2.0509999999999993
+n2000_d200_Higher,Corrected NSR,SVRG,8,1,0.6589999999999991
+n10000_d50_Lower,Corrected NSR,Tuned fixed,8,0,0.051199999999999996
+n10000_d50_Lower,Corrected NSR,Grid oracle,8,0,0.051199999999999996
+n10000_d50_Lower,Corrected NSR,SVRG,8,8,-6.3792
+n10000_d50_Higher,Corrected NSR,Tuned fixed,8,0,0.5391999999999999
+n10000_d50_Higher,Corrected NSR,Grid oracle,8,0,0.5391999999999999
+n10000_d50_Higher,Corrected NSR,SVRG,8,8,-2.0256000000000003
+n10000_d200_Lower,Corrected NSR,Tuned fixed,8,0,0.15519999999999998
+n10000_d200_Lower,Corrected NSR,Grid oracle,8,0,0.15759999999999996
+n10000_d200_Lower,Corrected NSR,SVRG,8,8,-8.1728
+n10000_d200_Higher,Corrected NSR,Tuned fixed,8,0,0.9604000000000001
+n10000_d200_Higher,Corrected NSR,Grid oracle,8,0,1.1867999999999999
+n10000_d200_Higher,Corrected NSR,SVRG,8,6,-1.318

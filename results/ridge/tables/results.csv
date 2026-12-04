@@ -1,0 +1,321 @@
+scenario,seed,method,hit,passes,restricted,diagnostic,tau,hit_diagnostic
+n2000_d50_Lower,601,SGD,True,4.48,4.48,0.0,,0.0
+n2000_d50_Lower,601,SVRG,True,7.864,7.864,0.0,,0.0
+n2000_d50_Lower,601,Tuned fixed,True,4.48,4.48,0.0,,0.0
+n2000_d50_Lower,601,Grid oracle,True,4.328,4.328,0.0,2.048,0.0
+n2000_d50_Lower,601,Corrected NSR,True,5.352,5.352,1.024,2.048,1.024
+n2000_d50_Lower,602,SGD,True,4.16,4.16,0.0,,0.0
+n2000_d50_Lower,602,SVRG,True,7.608,7.608,0.0,,0.0
+n2000_d50_Lower,602,Tuned fixed,True,4.16,4.16,0.0,,0.0
+n2000_d50_Lower,602,Grid oracle,True,4.16,4.16,0.0,,0.0
+n2000_d50_Lower,602,Corrected NSR,True,5.48,5.48,1.152,2.304,1.152
+n2000_d50_Lower,603,SGD,True,3.808,3.808,0.0,,0.0
+n2000_d50_Lower,603,SVRG,True,7.8,7.8,0.0,,0.0
+n2000_d50_Lower,603,Tuned fixed,True,3.808,3.808,0.0,,0.0
+n2000_d50_Lower,603,Grid oracle,True,3.808,3.808,0.0,,0.0
+n2000_d50_Lower,603,Corrected NSR,True,5.096,5.096,1.024,2.048,1.024
+n2000_d50_Lower,604,SGD,True,4.32,4.32,0.0,,0.0
+n2000_d50_Lower,604,SVRG,True,7.736,7.736,0.0,,0.0
+n2000_d50_Lower,604,Tuned fixed,True,4.32,4.32,0.0,,0.0
+n2000_d50_Lower,604,Grid oracle,True,4.2,4.2,0.0,2.048,0.0
+n2000_d50_Lower,604,Corrected NSR,True,5.352,5.352,1.152,2.304,1.152
+n2000_d50_Lower,605,SGD,True,3.808,3.808,0.0,,0.0
+n2000_d50_Lower,605,SVRG,True,7.8,7.8,0.0,,0.0
+n2000_d50_Lower,605,Tuned fixed,True,3.808,3.808,0.0,,0.0
+n2000_d50_Lower,605,Grid oracle,True,3.808,3.808,0.0,,0.0
+n2000_d50_Lower,605,Corrected NSR,True,4.968,4.968,1.024,2.048,1.024
+n2000_d50_Lower,606,SGD,True,4.128,4.128,0.0,,0.0
+n2000_d50_Lower,606,SVRG,True,7.864,7.864,0.0,,0.0
+n2000_d50_Lower,606,Tuned fixed,True,4.128,4.128,0.0,,0.0
+n2000_d50_Lower,606,Grid oracle,True,4.128,4.128,0.0,,0.0
+n2000_d50_Lower,606,Corrected NSR,True,5.288,5.288,1.152,2.304,1.152
+n2000_d50_Lower,607,SGD,True,4.0,4.0,0.0,,0.0
+n2000_d50_Lower,607,SVRG,True,8.056,8.056,0.0,,0.0
+n2000_d50_Lower,607,Tuned fixed,True,4.0,4.0,0.0,,0.0
+n2000_d50_Lower,607,Grid oracle,True,4.0,4.0,0.0,,0.0
+n2000_d50_Lower,607,Corrected NSR,True,5.416,5.416,1.152,2.304,1.152
+n2000_d50_Lower,608,SGD,True,3.648,3.648,0.0,,0.0
+n2000_d50_Lower,608,SVRG,True,7.672,7.672,0.0,,0.0
+n2000_d50_Lower,608,Tuned fixed,True,3.648,3.648,0.0,,0.0
+n2000_d50_Lower,608,Grid oracle,True,3.648,3.648,0.0,,0.0
+n2000_d50_Lower,608,Corrected NSR,True,5.224,5.224,1.152,2.304,1.152
+n2000_d50_Higher,601,SGD,False,,50.0,0.0,,
+n2000_d50_Higher,601,SVRG,True,7.864,7.864,0.0,,0.0
+n2000_d50_Higher,601,Tuned fixed,True,6.288,6.288,0.0,1.024,0.0
+n2000_d50_Higher,601,Grid oracle,True,6.288,6.288,0.0,1.024,0.0
+n2000_d50_Higher,601,Corrected NSR,True,6.8,6.8,0.512,1.024,0.512
+n2000_d50_Higher,602,SGD,False,,50.0,0.0,,
+n2000_d50_Higher,602,SVRG,True,7.608,7.608,0.0,,0.0
+n2000_d50_Higher,602,Tuned fixed,True,6.288,6.288,0.0,1.024,0.0
+n2000_d50_Higher,602,Grid oracle,True,6.256,6.256,0.0,0.992,0.0
+n2000_d50_Higher,602,Corrected NSR,True,6.8,6.8,0.512,1.024,0.512
+n2000_d50_Higher,603,SGD,False,,50.0,0.0,,
+n2000_d50_Higher,603,SVRG,True,7.8,7.8,0.0,,0.0
+n2000_d50_Higher,603,Tuned fixed,True,5.968,5.968,0.0,1.024,0.0
+n2000_d50_Higher,603,Grid oracle,True,5.936,5.936,0.0,0.992,0.0
+n2000_d50_Higher,603,Corrected NSR,True,6.8,6.8,0.384,0.768,0.384
+n2000_d50_Higher,604,SGD,False,,50.0,0.0,,
+n2000_d50_Higher,604,SVRG,True,7.736,7.736,0.0,,0.0
+n2000_d50_Higher,604,Tuned fixed,True,6.096,6.096,0.0,1.024,0.0
+n2000_d50_Higher,604,Grid oracle,True,5.968,5.968,0.0,0.768,0.0
+n2000_d50_Higher,604,Corrected NSR,True,6.352,6.352,0.384,0.768,0.384
+n2000_d50_Higher,605,SGD,False,,50.0,0.0,,
+n2000_d50_Higher,605,SVRG,True,7.8,7.8,0.0,,0.0
+n2000_d50_Higher,605,Tuned fixed,True,6.16,6.16,0.0,1.024,0.0
+n2000_d50_Higher,605,Grid oracle,True,6.128,6.128,0.0,0.992,0.0
+n2000_d50_Higher,605,Corrected NSR,True,8.44,8.44,0.384,0.768,0.384
+n2000_d50_Higher,606,SGD,False,,50.0,0.0,,
+n2000_d50_Higher,606,SVRG,True,7.928,7.928,0.0,,0.0
+n2000_d50_Higher,606,Tuned fixed,True,6.16,6.16,0.0,1.024,0.0
+n2000_d50_Higher,606,Grid oracle,True,6.128,6.128,0.0,0.992,0.0
+n2000_d50_Higher,606,Corrected NSR,True,6.672,6.672,0.512,1.024,0.512
+n2000_d50_Higher,607,SGD,False,,50.0,0.0,,
+n2000_d50_Higher,607,SVRG,True,8.056,8.056,0.0,,0.0
+n2000_d50_Higher,607,Tuned fixed,True,8.376,8.376,0.0,1.024,0.0
+n2000_d50_Higher,607,Grid oracle,True,6.672,6.672,0.0,1.536,0.0
+n2000_d50_Higher,607,Corrected NSR,True,8.504,8.504,0.384,0.768,0.384
+n2000_d50_Higher,608,SGD,False,,50.0,0.0,,
+n2000_d50_Higher,608,SVRG,True,7.672,7.672,0.0,,0.0
+n2000_d50_Higher,608,Tuned fixed,True,6.544,6.544,0.0,1.024,0.0
+n2000_d50_Higher,608,Grid oracle,True,6.032,6.032,0.0,0.768,0.0
+n2000_d50_Higher,608,Corrected NSR,True,6.416,6.416,0.384,0.768,0.384
+n2000_d200_Lower,601,SGD,True,20.736,20.736,0.0,,0.0
+n2000_d200_Lower,601,SVRG,True,13.576,13.576,0.0,,0.0
+n2000_d200_Lower,601,Tuned fixed,True,6.44,6.44,0.0,4.992,0.0
+n2000_d200_Lower,601,Grid oracle,True,6.44,6.44,0.0,4.992,0.0
+n2000_d200_Lower,601,Corrected NSR,True,8.272,8.272,1.28,2.56,1.28
+n2000_d200_Lower,602,SGD,True,17.568,17.568,0.0,,0.0
+n2000_d200_Lower,602,SVRG,True,13.64,13.64,0.0,,0.0
+n2000_d200_Lower,602,Tuned fixed,True,6.376,6.376,0.0,4.992,0.0
+n2000_d200_Lower,602,Grid oracle,True,6.376,6.376,0.0,4.992,0.0
+n2000_d200_Lower,602,Corrected NSR,True,8.208,8.208,1.28,2.56,1.28
+n2000_d200_Lower,603,SGD,True,18.944,18.944,0.0,,0.0
+n2000_d200_Lower,603,SVRG,True,13.576,13.576,0.0,,0.0
+n2000_d200_Lower,603,Tuned fixed,True,6.504,6.504,0.0,4.992,0.0
+n2000_d200_Lower,603,Grid oracle,True,6.504,6.504,0.0,4.992,0.0
+n2000_d200_Lower,603,Corrected NSR,True,8.4,8.4,1.28,2.56,1.28
+n2000_d200_Lower,604,SGD,True,22.464,22.464,0.0,,0.0
+n2000_d200_Lower,604,SVRG,True,13.64,13.64,0.0,,0.0
+n2000_d200_Lower,604,Tuned fixed,True,6.376,6.376,0.0,4.992,0.0
+n2000_d200_Lower,604,Grid oracle,True,6.376,6.376,0.0,4.992,0.0
+n2000_d200_Lower,604,Corrected NSR,True,8.144,8.144,1.152,2.304,1.152
+n2000_d200_Lower,605,SGD,True,21.888,21.888,0.0,,0.0
+n2000_d200_Lower,605,SVRG,True,13.704,13.704,0.0,,0.0
+n2000_d200_Lower,605,Tuned fixed,True,6.504,6.504,0.0,4.992,0.0
+n2000_d200_Lower,605,Grid oracle,True,6.504,6.504,0.0,4.992,0.0
+n2000_d200_Lower,605,Corrected NSR,True,8.144,8.144,1.152,2.304,1.152
+n2000_d200_Lower,606,SGD,True,21.088,21.088,0.0,,0.0
+n2000_d200_Lower,606,SVRG,True,13.64,13.64,0.0,,0.0
+n2000_d200_Lower,606,Tuned fixed,True,6.44,6.44,0.0,4.992,0.0
+n2000_d200_Lower,606,Grid oracle,True,6.44,6.44,0.0,4.992,0.0
+n2000_d200_Lower,606,Corrected NSR,True,8.272,8.272,1.28,2.56,1.28
+n2000_d200_Lower,607,SGD,True,23.968,23.968,0.0,,0.0
+n2000_d200_Lower,607,SVRG,True,13.704,13.704,0.0,,0.0
+n2000_d200_Lower,607,Tuned fixed,True,6.44,6.44,0.0,4.992,0.0
+n2000_d200_Lower,607,Grid oracle,True,6.44,6.44,0.0,4.992,0.0
+n2000_d200_Lower,607,Corrected NSR,True,8.336,8.336,1.28,2.56,1.28
+n2000_d200_Lower,608,SGD,True,23.808,23.808,0.0,,0.0
+n2000_d200_Lower,608,SVRG,True,13.704,13.704,0.0,,0.0
+n2000_d200_Lower,608,Tuned fixed,True,6.44,6.44,0.0,4.992,0.0
+n2000_d200_Lower,608,Grid oracle,True,6.44,6.44,0.0,4.992,0.0
+n2000_d200_Lower,608,Corrected NSR,True,8.336,8.336,1.28,2.56,1.28
+n2000_d200_Higher,601,SGD,False,,50.0,0.0,,
+n2000_d200_Higher,601,SVRG,True,13.704,13.704,0.0,,0.0
+n2000_d200_Higher,601,Tuned fixed,True,14.472,14.472,0.0,1.024,0.0
+n2000_d200_Higher,601,Grid oracle,True,13.472,13.472,0.0,2.56,0.0
+n2000_d200_Higher,601,Corrected NSR,True,14.984,14.984,0.512,1.024,0.512
+n2000_d200_Higher,602,SGD,False,,50.0,0.0,,
+n2000_d200_Higher,602,SVRG,True,13.96,13.96,0.0,,0.0
+n2000_d200_Higher,602,Tuned fixed,True,11.808,11.808,0.0,1.024,0.0
+n2000_d200_Higher,602,Grid oracle,True,11.712,11.712,0.0,0.992,0.0
+n2000_d200_Higher,602,Corrected NSR,True,14.472,14.472,0.384,0.768,0.384
+n2000_d200_Higher,603,SGD,False,,50.0,0.0,,
+n2000_d200_Higher,603,SVRG,True,13.832,13.832,0.0,,0.0
+n2000_d200_Higher,603,Tuned fixed,True,11.872,11.872,0.0,1.024,0.0
+n2000_d200_Higher,603,Grid oracle,True,11.776,11.776,0.0,0.992,0.0
+n2000_d200_Higher,603,Corrected NSR,True,13.152,13.152,0.768,1.536,0.768
+n2000_d200_Higher,604,SGD,False,,50.0,0.0,,
+n2000_d200_Higher,604,SVRG,True,13.768,13.768,0.0,,0.0
+n2000_d200_Higher,604,Tuned fixed,True,14.408,14.408,0.0,1.024,0.0
+n2000_d200_Higher,604,Grid oracle,True,12.896,12.896,0.0,2.048,0.0
+n2000_d200_Higher,604,Corrected NSR,True,14.664,14.664,0.384,0.768,0.384
+n2000_d200_Higher,605,SGD,False,,50.0,0.0,,
+n2000_d200_Higher,605,SVRG,True,13.896,13.896,0.0,,0.0
+n2000_d200_Higher,605,Tuned fixed,True,14.6,14.6,0.0,1.024,0.0
+n2000_d200_Higher,605,Grid oracle,True,12.384,12.384,0.0,1.28,0.0
+n2000_d200_Higher,605,Corrected NSR,True,15.112,15.112,0.512,1.024,0.512
+n2000_d200_Higher,606,SGD,False,,50.0,0.0,,
+n2000_d200_Higher,606,SVRG,True,14.088,14.088,0.0,,0.0
+n2000_d200_Higher,606,Tuned fixed,True,14.344,14.344,0.0,1.024,0.0
+n2000_d200_Higher,606,Grid oracle,True,12.448,12.448,0.0,1.536,0.0
+n2000_d200_Higher,606,Corrected NSR,True,14.536,14.536,0.384,0.768,0.384
+n2000_d200_Higher,607,SGD,False,,50.0,0.0,,
+n2000_d200_Higher,607,SVRG,True,13.832,13.832,0.0,,0.0
+n2000_d200_Higher,607,Tuned fixed,True,14.408,14.408,0.0,1.024,0.0
+n2000_d200_Higher,607,Grid oracle,True,12.512,12.512,0.0,1.792,0.0
+n2000_d200_Higher,607,Corrected NSR,True,14.6,14.6,0.384,0.768,0.384
+n2000_d200_Higher,608,SGD,False,,50.0,0.0,,
+n2000_d200_Higher,608,SVRG,True,13.768,13.768,0.0,,0.0
+n2000_d200_Higher,608,Tuned fixed,True,14.344,14.344,0.0,1.024,0.0
+n2000_d200_Higher,608,Grid oracle,True,12.512,12.512,0.0,1.536,0.0
+n2000_d200_Higher,608,Corrected NSR,True,14.6,14.6,0.384,0.768,0.384
+n10000_d50_Lower,601,SGD,True,0.6528,0.6528,0.0,,0.0
+n10000_d50_Lower,601,SVRG,True,7.1728,7.1728,0.0,,0.0
+n10000_d50_Lower,601,Tuned fixed,True,0.6528,0.6528,0.0,,0.0
+n10000_d50_Lower,601,Grid oracle,True,0.6528,0.6528,0.0,,0.0
+n10000_d50_Lower,601,Corrected NSR,True,0.704,0.704,0.0512,,0.0512
+n10000_d50_Lower,602,SGD,True,0.7232,0.7232,0.0,,0.0
+n10000_d50_Lower,602,SVRG,True,7.1344,7.1344,0.0,,0.0
+n10000_d50_Lower,602,Tuned fixed,True,0.7232,0.7232,0.0,,0.0
+n10000_d50_Lower,602,Grid oracle,True,0.7232,0.7232,0.0,,0.0
+n10000_d50_Lower,602,Corrected NSR,True,0.7744,0.7744,0.0512,,0.0512
+n10000_d50_Lower,603,SGD,True,0.6656,0.6656,0.0,,0.0
+n10000_d50_Lower,603,SVRG,True,7.1472,7.1472,0.0,,0.0
+n10000_d50_Lower,603,Tuned fixed,True,0.6656,0.6656,0.0,,0.0
+n10000_d50_Lower,603,Grid oracle,True,0.6656,0.6656,0.0,,0.0
+n10000_d50_Lower,603,Corrected NSR,True,0.7168,0.7168,0.0512,,0.0512
+n10000_d50_Lower,604,SGD,True,0.7296,0.7296,0.0,,0.0
+n10000_d50_Lower,604,SVRG,True,7.1216,7.1216,0.0,,0.0
+n10000_d50_Lower,604,Tuned fixed,True,0.7296,0.7296,0.0,,0.0
+n10000_d50_Lower,604,Grid oracle,True,0.7296,0.7296,0.0,,0.0
+n10000_d50_Lower,604,Corrected NSR,True,0.7808,0.7808,0.0512,,0.0512
+n10000_d50_Lower,605,SGD,True,0.736,0.736,0.0,,0.0
+n10000_d50_Lower,605,SVRG,True,7.1728,7.1728,0.0,,0.0
+n10000_d50_Lower,605,Tuned fixed,True,0.736,0.736,0.0,,0.0
+n10000_d50_Lower,605,Grid oracle,True,0.736,0.736,0.0,,0.0
+n10000_d50_Lower,605,Corrected NSR,True,0.7872,0.7872,0.0512,,0.0512
+n10000_d50_Lower,606,SGD,True,0.672,0.672,0.0,,0.0
+n10000_d50_Lower,606,SVRG,True,7.0704,7.0704,0.0,,0.0
+n10000_d50_Lower,606,Tuned fixed,True,0.672,0.672,0.0,,0.0
+n10000_d50_Lower,606,Grid oracle,True,0.672,0.672,0.0,,0.0
+n10000_d50_Lower,606,Corrected NSR,True,0.7232,0.7232,0.0512,,0.0512
+n10000_d50_Lower,607,SGD,True,0.7168,0.7168,0.0,,0.0
+n10000_d50_Lower,607,SVRG,True,7.1088,7.1088,0.0,,0.0
+n10000_d50_Lower,607,Tuned fixed,True,0.7168,0.7168,0.0,,0.0
+n10000_d50_Lower,607,Grid oracle,True,0.7168,0.7168,0.0,,0.0
+n10000_d50_Lower,607,Corrected NSR,True,0.768,0.768,0.0512,,0.0512
+n10000_d50_Lower,608,SGD,True,0.6848,0.6848,0.0,,0.0
+n10000_d50_Lower,608,SVRG,True,7.096,7.096,0.0,,0.0
+n10000_d50_Lower,608,Tuned fixed,True,0.6848,0.6848,0.0,,0.0
+n10000_d50_Lower,608,Grid oracle,True,0.6848,0.6848,0.0,,0.0
+n10000_d50_Lower,608,Corrected NSR,True,0.736,0.736,0.0512,,0.0512
+n10000_d50_Higher,601,SGD,False,,50.0,0.0,,
+n10000_d50_Higher,601,SVRG,True,7.1728,7.1728,0.0,,0.0
+n10000_d50_Higher,601,Tuned fixed,True,4.5664,4.5664,0.0,0.2496,0.0
+n10000_d50_Higher,601,Grid oracle,True,4.5664,4.5664,0.0,0.2496,0.0
+n10000_d50_Higher,601,Corrected NSR,True,5.1808,5.1808,0.0768,0.7488,0.0768
+n10000_d50_Higher,602,SGD,False,,50.0,0.0,,
+n10000_d50_Higher,602,SVRG,True,7.1344,7.1344,0.0,,0.0
+n10000_d50_Higher,602,Tuned fixed,True,4.5024,4.5024,0.0,0.2496,0.0
+n10000_d50_Higher,602,Grid oracle,True,4.5024,4.5024,0.0,0.2496,0.0
+n10000_d50_Higher,602,Corrected NSR,True,5.1936,5.1936,0.0768,0.7488,0.0768
+n10000_d50_Higher,603,SGD,False,,50.0,0.0,,
+n10000_d50_Higher,603,SVRG,True,7.1344,7.1344,0.0,,0.0
+n10000_d50_Higher,603,Tuned fixed,True,4.6688,4.6688,0.0,0.2496,0.0
+n10000_d50_Higher,603,Grid oracle,True,4.6688,4.6688,0.0,0.2496,0.0
+n10000_d50_Higher,603,Corrected NSR,True,5.104,5.104,0.0768,0.7488,0.0768
+n10000_d50_Higher,604,SGD,False,,50.0,0.0,,
+n10000_d50_Higher,604,SVRG,True,7.1344,7.1344,0.0,,0.0
+n10000_d50_Higher,604,Tuned fixed,True,4.5792,4.5792,0.0,0.2496,0.0
+n10000_d50_Higher,604,Grid oracle,True,4.5792,4.5792,0.0,0.2496,0.0
+n10000_d50_Higher,604,Corrected NSR,True,5.0784,5.0784,0.0768,0.7488,0.0768
+n10000_d50_Higher,605,SGD,False,,50.0,0.0,,
+n10000_d50_Higher,605,SVRG,True,7.1728,7.1728,0.0,,0.0
+n10000_d50_Higher,605,Tuned fixed,True,4.5536,4.5536,0.0,0.2496,0.0
+n10000_d50_Higher,605,Grid oracle,True,4.5536,4.5536,0.0,0.2496,0.0
+n10000_d50_Higher,605,Corrected NSR,True,5.0272,5.0272,0.0768,0.7488,0.0768
+n10000_d50_Higher,606,SGD,False,,50.0,0.0,,
+n10000_d50_Higher,606,SVRG,True,7.0832,7.0832,0.0,,0.0
+n10000_d50_Higher,606,Tuned fixed,True,4.5408,4.5408,0.0,0.2496,0.0
+n10000_d50_Higher,606,Grid oracle,True,4.5408,4.5408,0.0,0.2496,0.0
+n10000_d50_Higher,606,Corrected NSR,True,5.0912,5.0912,0.0768,0.7488,0.0768
+n10000_d50_Higher,607,SGD,False,,50.0,0.0,,
+n10000_d50_Higher,607,SVRG,True,7.096,7.096,0.0,,0.0
+n10000_d50_Higher,607,Tuned fixed,True,4.5792,4.5792,0.0,0.2496,0.0
+n10000_d50_Higher,607,Grid oracle,True,4.5792,4.5792,0.0,0.2496,0.0
+n10000_d50_Higher,607,Corrected NSR,True,5.04,5.04,0.0768,0.7488,0.0768
+n10000_d50_Higher,608,SGD,False,,50.0,0.0,,
+n10000_d50_Higher,608,SVRG,True,7.096,7.096,0.0,,0.0
+n10000_d50_Higher,608,Tuned fixed,True,4.5152,4.5152,0.0,0.2496,0.0
+n10000_d50_Higher,608,Grid oracle,True,4.5152,4.5152,0.0,0.2496,0.0
+n10000_d50_Higher,608,Corrected NSR,True,5.104,5.104,0.0768,0.7488,0.0768
+n10000_d200_Lower,601,SGD,True,21.4848,21.4848,0.0,,0.0
+n10000_d200_Lower,601,SVRG,True,10.1952,10.1952,0.0,,0.0
+n10000_d200_Lower,601,Tuned fixed,True,1.8576,1.8576,0.0,0.4992,0.0
+n10000_d200_Lower,601,Grid oracle,True,1.8576,1.8576,0.0,0.4992,0.0
+n10000_d200_Lower,601,Corrected NSR,True,2.0304,2.0304,0.0768,0.7488,0.0768
+n10000_d200_Lower,602,SGD,True,22.7072,22.7072,0.0,,0.0
+n10000_d200_Lower,602,SVRG,True,10.1696,10.1696,0.0,,0.0
+n10000_d200_Lower,602,Tuned fixed,True,1.96,1.96,0.0,0.4992,0.0
+n10000_d200_Lower,602,Grid oracle,True,1.9408,1.9408,0.0,0.7488,0.0
+n10000_d200_Lower,602,Corrected NSR,True,2.0176,2.0176,0.0768,0.7488,0.0768
+n10000_d200_Lower,603,SGD,True,22.432,22.432,0.0,,0.0
+n10000_d200_Lower,603,SVRG,True,10.1696,10.1696,0.0,,0.0
+n10000_d200_Lower,603,Tuned fixed,True,1.8448,1.8448,0.0,0.4992,0.0
+n10000_d200_Lower,603,Grid oracle,True,1.8448,1.8448,0.0,0.4992,0.0
+n10000_d200_Lower,603,Corrected NSR,True,2.0304,2.0304,0.0768,0.7488,0.0768
+n10000_d200_Lower,604,SGD,True,24.0768,24.0768,0.0,,0.0
+n10000_d200_Lower,604,SVRG,True,10.1952,10.1952,0.0,,0.0
+n10000_d200_Lower,604,Tuned fixed,True,1.8192,1.8192,0.0,0.4992,0.0
+n10000_d200_Lower,604,Grid oracle,True,1.8192,1.8192,0.0,0.4992,0.0
+n10000_d200_Lower,604,Corrected NSR,True,2.0176,2.0176,0.0768,0.7488,0.0768
+n10000_d200_Lower,605,SGD,True,20.7296,20.7296,0.0,,0.0
+n10000_d200_Lower,605,SVRG,True,10.1952,10.1952,0.0,,0.0
+n10000_d200_Lower,605,Tuned fixed,True,1.832,1.832,0.0,0.4992,0.0
+n10000_d200_Lower,605,Grid oracle,True,1.832,1.832,0.0,0.4992,0.0
+n10000_d200_Lower,605,Corrected NSR,True,2.0048,2.0048,0.0768,0.7488,0.0768
+n10000_d200_Lower,606,SGD,True,21.2352,21.2352,0.0,,0.0
+n10000_d200_Lower,606,SVRG,True,10.1696,10.1696,0.0,,0.0
+n10000_d200_Lower,606,Tuned fixed,True,1.7936,1.7936,0.0,0.4992,0.0
+n10000_d200_Lower,606,Grid oracle,True,1.7936,1.7936,0.0,0.4992,0.0
+n10000_d200_Lower,606,Corrected NSR,True,2.0048,2.0048,0.0768,0.7488,0.0768
+n10000_d200_Lower,607,SGD,True,19.4688,19.4688,0.0,,0.0
+n10000_d200_Lower,607,SVRG,True,10.208,10.208,0.0,,0.0
+n10000_d200_Lower,607,Tuned fixed,True,1.896,1.896,0.0,0.4992,0.0
+n10000_d200_Lower,607,Grid oracle,True,1.896,1.896,0.0,0.4992,0.0
+n10000_d200_Lower,607,Corrected NSR,True,2.0176,2.0176,0.0768,0.7488,0.0768
+n10000_d200_Lower,608,SGD,True,14.8864,14.8864,0.0,,0.0
+n10000_d200_Lower,608,SVRG,True,10.208,10.208,0.0,,0.0
+n10000_d200_Lower,608,Tuned fixed,True,1.8832,1.8832,0.0,0.4992,0.0
+n10000_d200_Lower,608,Grid oracle,True,1.8832,1.8832,0.0,0.4992,0.0
+n10000_d200_Lower,608,Corrected NSR,True,2.0048,2.0048,0.0768,0.7488,0.0768
+n10000_d200_Higher,601,SGD,False,,50.0,0.0,,
+n10000_d200_Higher,601,SVRG,True,10.1952,10.1952,0.0,,0.0
+n10000_d200_Higher,601,Tuned fixed,True,7.9664,7.9664,0.0,0.4992,0.0
+n10000_d200_Higher,601,Grid oracle,True,7.6528,7.6528,0.0,0.2496,0.0
+n10000_d200_Higher,601,Corrected NSR,True,8.1648,8.1648,0.0768,0.7488,0.0768
+n10000_d200_Higher,602,SGD,False,,50.0,0.0,,
+n10000_d200_Higher,602,SVRG,True,10.1824,10.1824,0.0,,0.0
+n10000_d200_Higher,602,Tuned fixed,True,7.9152,7.9152,0.0,0.4992,0.0
+n10000_d200_Higher,602,Grid oracle,True,7.7552,7.7552,0.0,0.2496,0.0
+n10000_d200_Higher,602,Corrected NSR,True,8.216,8.216,0.0768,0.7488,0.0768
+n10000_d200_Higher,603,SGD,False,,50.0,0.0,,
+n10000_d200_Higher,603,SVRG,True,10.1568,10.1568,0.0,,0.0
+n10000_d200_Higher,603,Tuned fixed,True,7.8896,7.8896,0.0,0.4992,0.0
+n10000_d200_Higher,603,Grid oracle,True,7.6528,7.6528,0.0,0.2496,0.0
+n10000_d200_Higher,603,Corrected NSR,True,10.88,10.88,0.0768,0.7488,0.0768
+n10000_d200_Higher,604,SGD,False,,50.0,0.0,,
+n10000_d200_Higher,604,SVRG,True,10.208,10.208,0.0,,0.0
+n10000_d200_Higher,604,Tuned fixed,True,7.864,7.864,0.0,0.4992,0.0
+n10000_d200_Higher,604,Grid oracle,True,7.864,7.864,0.0,0.4992,0.0
+n10000_d200_Higher,604,Corrected NSR,True,8.1904,8.1904,0.0768,0.7488,0.0768
+n10000_d200_Higher,605,SGD,False,,50.0,0.0,,
+n10000_d200_Higher,605,SVRG,True,10.208,10.208,0.0,,0.0
+n10000_d200_Higher,605,Tuned fixed,True,7.8896,7.8896,0.0,0.4992,0.0
+n10000_d200_Higher,605,Grid oracle,True,7.6528,7.6528,0.0,0.2496,0.0
+n10000_d200_Higher,605,Corrected NSR,True,8.1904,8.1904,0.0768,0.7488,0.0768
+n10000_d200_Higher,606,SGD,False,,50.0,0.0,,
+n10000_d200_Higher,606,SVRG,True,10.1696,10.1696,0.0,,0.0
+n10000_d200_Higher,606,Tuned fixed,True,7.9408,7.9408,0.0,0.4992,0.0
+n10000_d200_Higher,606,Grid oracle,True,7.6016,7.6016,0.0,0.2496,0.0
+n10000_d200_Higher,606,Corrected NSR,True,8.1392,8.1392,0.0768,0.7488,0.0768
+n10000_d200_Higher,607,SGD,False,,50.0,0.0,,
+n10000_d200_Higher,607,SVRG,True,10.208,10.208,0.0,,0.0
+n10000_d200_Higher,607,Tuned fixed,True,7.9792,7.9792,0.0,0.4992,0.0
+n10000_d200_Higher,607,Grid oracle,True,7.6528,7.6528,0.0,0.2496,0.0
+n10000_d200_Higher,607,Corrected NSR,True,8.28,8.28,0.0768,0.7488,0.0768
+n10000_d200_Higher,608,SGD,False,,50.0,0.0,,
+n10000_d200_Higher,608,SVRG,True,10.1952,10.1952,0.0,,0.0
+n10000_d200_Higher,608,Tuned fixed,True,7.8512,7.8512,0.0,0.4992,0.0
+n10000_d200_Higher,608,Grid oracle,True,7.6528,7.6528,0.0,0.2496,0.0
+n10000_d200_Higher,608,Corrected NSR,True,10.9184,10.9184,0.0768,0.7488,0.0768
