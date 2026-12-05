@@ -10,43 +10,43 @@ This experiment investigates whether an online estimate of the gradient noise-to
 
 ### 1.2 Logistic Objective and Gradients
 
-For $n$ observations and $d$ features, the L2-regularized logistic objective and component gradient are
+For $`n`$ observations and $`d`$ features, the L2-regularized logistic objective and component gradient are
 
-$$
+```math
 f(w)=\frac{1}{n}\sum_{i=1}^{n}\log(1+\exp(-y_i x_i^\top w))+\frac{\lambda}{2}\|w\|^2,
 \qquad
 g_i(w)=-\frac{y_i x_i}{1+\exp(y_i x_i^\top w)}+\lambda w.
-$$
+```
 
-Here $X\in\mathbb{R}^{n\times d}$ is the feature matrix with rows $x_i^\top$, $y_i\in\{-1,1\}$ is the binary label, $w\in\mathbb{R}^d$ is the coefficient vector, and $\lambda>0$ controls regularization. The simulated intercept is zero, and no separate intercept is fitted.
+Here $`X\in\mathbb{R}^{n\times d}`$ is the feature matrix with rows $`x_i^\top`$, $`y_i\in\{-1,1\}`$ is the binary label, $`w\in\mathbb{R}^d`$ is the coefficient vector, and $`\lambda>0`$ controls regularization. The simulated intercept is zero, and no separate intercept is fitted.
 
 The full gradient and mini-batch gradient are
 
-$$
+```math
 g(w)=\nabla f(w)=\frac{1}{n}\sum_{i=1}^{n}g_i(w),
 \qquad
 g_B(w)=\frac{1}{b}\sum_{j=1}^{b}g_{i_j}(w).
-$$
+```
 
-The batch $B=(i_1,\ldots,i_b)$ is sampled uniformly with replacement, so $\mathbb{E}[g_B(w)\mid w]=g(w)$ for a fresh batch. The regularized objective is $\lambda$-strongly convex and has a unique minimizer $w^*=\arg\min_w f(w)$.
+The batch $`B=(i_1,\ldots,i_b)`$ is sampled uniformly with replacement, so $`\mathbb{E}[g_B(w)\mid w]=g(w)`$ for a fresh batch. The regularized objective is $`\lambda`$-strongly convex and has a unique minimizer $`w^*=\arg\min_w f(w)`$.
 
 ### 1.3 Numerical Reference Solution
 
-Since regularized logistic regression generally has no closed-form solution, L-BFGS-B (Byrd et al., 1995) computes a high-accuracy reference solution $w_{\mathrm{ref}}$. The objective gap is defined as
+Since regularized logistic regression generally has no closed-form solution, L-BFGS-B (Byrd et al., 1995) computes a high-accuracy reference solution $`w_{\mathrm{ref}}`$. The objective gap is defined as
 
-$$
+```math
 \operatorname{gap}(w)=f(w)-f_{\mathrm{ref}},
 \qquad f_{\mathrm{ref}}=f(w_{\mathrm{ref}}).
-$$
+```
 
-By $\lambda$-strong convexity,
+By $`\lambda`$-strong convexity,
 
-$$
+```math
 0\leq f(w_{\mathrm{ref}})-f(w^*)
 \leq \frac{\|\nabla f(w_{\mathrm{ref}})\|^2}{2\lambda}.
-$$
+```
 
-The experiment requires this upper bound to be less than $10^{-8}\epsilon$, where $\epsilon=10^{-4}$ is the target accuracy. Thus the reference gap approximates the true optimality gap to within $10^{-12}$ in objective value.
+The experiment requires this upper bound to be less than $`10^{-8}\epsilon`$, where $`\epsilon=10^{-4}`$ is the target accuracy. Thus the reference gap approximates the true optimality gap to within $`10^{-12}`$ in objective value.
 
 The reference solution is used for calibration, convergence evaluation, and target attainment, not for gradient updates or the NSR trigger. Reference-solution computation and objective scoring are excluded from the gradient-cost measure.
 
@@ -56,89 +56,89 @@ The reference solution is used for calibration, convergence evaluation, and targ
 
 Mini-batch SGD uses
 
-$$
+```math
 w_{t+1}=w_t-\alpha_t g_{B_t}(w_t),
 \qquad \alpha_t=\frac{\alpha_0}{1+\gamma C_t/n},
-$$
+```
 
-where $\alpha_0$ is the initial learning rate, $\gamma$ is the decay parameter, and $C_t=tb$ counts SGD component gradient evaluations before update $t+1$, excluding diagnostic cost.
+where $`\alpha_0`$ is the initial learning rate, $`\gamma`$ is the decay parameter, and $`C_t=tb`$ counts SGD component gradient evaluations before update $`t+1`$, excluding diagnostic cost.
 
-SVRG (Johnson and Zhang, 2013) computes a full gradient at a snapshot $\tilde w$. Its inner updates use the same batch $B_t$ in both component-gradient terms:
+SVRG (Johnson and Zhang, 2013) computes a full gradient at a snapshot $`\tilde w`$. Its inner updates use the same batch $`B_t`$ in both component-gradient terms:
 
-$$
+```math
 v_t=g_{B_t}(w_t)-g_{B_t}(\tilde w)+g(\tilde w),
 \qquad w_{t+1}=w_t-\eta v_t.
-$$
+```
 
-The learning rate $\eta$ is constant. Each outer round has at most $m=\lceil n/b\rceil$ inner updates, and the final iterate becomes the next snapshot. Pure SGD and pure SVRG start at $w_0=0$ and sample with replacement.
+The learning rate $`\eta`$ is constant. Each outer round has at most $`m=\lceil n/b\rceil`$ inner updates, and the final iterate becomes the next snapshot. Pure SGD and pure SVRG start at $`w_0=0`$ and sample with replacement.
 
 ### 2.2 Fixed Switch
 
-A fixed-switch run starts with SGD and switches to SVRG after the prescribed $k$th SGD update, using $w_k$ as the SVRG starting point. The switch time in SGD passes is
+A fixed-switch run starts with SGD and switches to SVRG after the prescribed $`k`$th SGD update, using $`w_k`$ as the SVRG starting point. The switch time in SGD passes is
 
-$$
+```math
 \tau_k=\frac{kb}{n}.
-$$
+```
 
-Let $k_c=\max\{1,\operatorname{round}(0.25n/b)\}$ be the diagnostic interval in SGD updates. The candidate set is
+Let $`k_c=\max\{1,\operatorname{round}(0.25n/b)\}`$ be the diagnostic interval in SGD updates. The candidate set is
 
-$$
+```math
 \mathcal{K}=\{jk_c:j\in\mathbb{N}_{+},\ jk_c\leq\operatorname{round}(3n/b)\}
 \cup\{\operatorname{round}(tn/b):t\in\{1,5,10\}\}.
-$$
+```
 
 Calibration selects one candidate (see Section 3.2), which remains fixed during evaluation. This method incurs no online diagnostic cost. If SGD reaches the target before or at the scheduled switch, the run stops without switching.
 
 ### 2.3 Corrected NSR Switch
 
-At a fixed iterate $w$, define the trace of the component-gradient covariance and the mini-batch gradient NSR as
+At a fixed iterate $`w`$, define the trace of the component-gradient covariance and the mini-batch gradient NSR as
 
-$$
+```math
 V(w)=\frac{1}{n}\sum_{i=1}^{n}\|g_i(w)-g(w)\|^2,
 \qquad \mathrm{NSR}_b(w)=\frac{V(w)/b}{\|g(w)\|^2}.
-$$
+```
 
-This is the simple gradient noise scale in McCandlish et al. (2018, Eq. 2.9) divided by the batch size $b$. For full-data NSR evaluation, $10^{-12}$ is added to the denominator as a numerical safeguard.
+This is the simple gradient noise scale in McCandlish et al. (2018, Eq. 2.9) divided by the batch size $`b`$. For full-data NSR evaluation, $`10^{-12}`$ is added to the denominator as a numerical safeguard.
 
-Each diagnostic draws $q$ additional component gradients $G_1,\ldots,G_q$ independently and uniformly with replacement. Their sample mean and covariance trace estimate are
+Each diagnostic draws $`q`$ additional component gradients $`G_1,\ldots,G_q`$ independently and uniformly with replacement. Their sample mean and covariance trace estimate are
 
-$$
+```math
 \bar G=\frac{1}{q}\sum_{j=1}^{q}G_j,
 \qquad \widehat V=\frac{1}{q-1}\sum_{j=1}^{q}\|G_j-\bar G\|^2.
-$$
+```
 
-Since $\mathbb{E}[\|\bar G\|^2\mid w]=\|g(w)\|^2+V(w)/q$, the correction in McCandlish et al. (2018, Appendix A.1) gives
+Since $`\mathbb{E}[\|\bar G\|^2\mid w]=\|g(w)\|^2+V(w)/q`$, the correction in McCandlish et al. (2018, Appendix A.1) gives
 
-$$
+```math
 \widehat N=\frac{\widehat V}{b},
 \qquad \widehat S=\|\bar G\|^2-\frac{\widehat V}{q}.
-$$
+```
 
-At fixed $w$, these are unbiased estimators of $V(w)/b$ and $\|g(w)\|^2$, respectively. Their ratio is not necessarily unbiased.
+At fixed $`w`$, these are unbiased estimators of $`V(w)/b`$ and $`\|g(w)\|^2`$, respectively. Their ratio is not necessarily unbiased.
 
 To smooth diagnostic fluctuations, average the noise and corrected signal estimates separately over the most recent three checks:
 
-$$
+```math
 \overline N_t=\frac{1}{3}\sum_{j=0}^{2}\widehat N_{t-j},
 \qquad \overline S_t=\frac{1}{3}\sum_{j=0}^{2}\widehat S_{t-j},
-$$
+```
 
-where $t$ indexes diagnostic checks, which generally occur at different iterates. Starting at the third check, switch from SGD to SVRG at the first time that
+where $`t`$ indexes diagnostic checks, which generally occur at different iterates. Starting at the third check, switch from SGD to SVRG at the first time that
 
-$$
+```math
 \boxed{\overline N_t>r\overline S_t},\qquad r>0.
-$$
+```
 
-Signed signal estimates are retained. A nonpositive average signal with positive average noise therefore triggers a switch even when a positive NSR ratio cannot be plotted. The threshold $r$ is calibrated and then held fixed. The three-check window, switching criterion, and treatment of nonpositive signal are project heuristics, not a theoretical guarantee of a cost-optimal switch.
+Signed signal estimates are retained. A nonpositive average signal with positive average noise therefore triggers a switch even when a positive NSR ratio cannot be plotted. The threshold $`r`$ is calibrated and then held fixed. The three-check window, switching criterion, and treatment of nonpositive signal are project heuristics, not a theoretical guarantee of a cost-optimal switch.
 
 ### 2.4 Grid Oracle
 
-For seed $s$, let $T_s(k)$ be the total first-hit gradient cost of switching at candidate $k\in\mathcal K$, with failures assigned $+\infty$. The Grid Oracle selects
+For seed $`s`$, let $`T_s(k)`$ be the total first-hit gradient cost of switching at candidate $`k\in\mathcal K`$, with failures assigned $`+\infty`$. The Grid Oracle selects
 
-$$
+```math
 k_s^{\mathrm{oracle}}=\arg\min_{k\in\mathcal K}T_s(k),
 \qquad \tau_s^{\mathrm{oracle}}=\frac{k_s^{\mathrm{oracle}}b}{n}.
-$$
+```
 
 Ties are resolved in favor of the earliest candidate. The selected time is a scheduled switch; no actual switch occurs if SGD reaches the target first. Candidates branch from a shared SGD trajectory. The reported cost is that of the selected path alone, excluding the offline search over other candidates.
 
@@ -146,12 +146,12 @@ Unlike Tuned Fixed, the Grid Oracle selects a path separately for each evaluatio
 
 ### 2.5 Gradient Accounting
 
-An SGD update costs $b$ component gradient evaluations, an SVRG snapshot gradient costs $n$, an SVRG inner update costs $2b$, and each online diagnostic costs $q$. Total equivalent gradient passes are
+An SGD update costs $`b`$ component gradient evaluations, an SVRG snapshot gradient costs $`n`$, an SVRG inner update costs $`2b`$, and each online diagnostic costs $`q`$. Total equivalent gradient passes are
 
-$$
+```math
 C_{\mathrm{total}}=C_{\mathrm{SGD}}+C_{\mathrm{SVRG}}+C_{\mathrm{diag}},
 \qquad P=\frac{C_{\mathrm{total}}}{n}.
-$$
+```
 
 Online checks are charged even if no switch follows. A check is skipped when the remaining budget cannot cover the check, a full gradient, and one SVRG inner update. Updates and diagnostics use separate random streams. SGD paths are shared across switching policies for a given seed, and SVRG continuations use seed + 1.
 
@@ -161,29 +161,29 @@ Reference-solution computation, calibration, objective scoring, offline diagnost
 
 ### 3.1 Data Simulation
 
-The experiment uses all eight combinations of sample size $n\in\{2000,10000\}$, dimension $d\in\{50,200\}$, and coefficient norm $\|\beta\|\in\{1,3\}$. Data are generated as
+The experiment uses all eight combinations of sample size $`n\in\{2000,10000\}`$, dimension $`d\in\{50,200\}`$, and coefficient norm $`\|\beta\|\in\{1,3\}`$. Data are generated as
 
-$$
+```math
 x_i\sim N(0,I_d),\qquad p_i=\frac{1}{1+\exp(-x_i^\top\beta)},
 \qquad z_i\mid x_i\sim\operatorname{Bernoulli}(p_i).
-$$
+```
 
-The binary labels are converted to $y_i=2z_i-1$ for the logistic objective. For each $(n,d)$ pair, data seed 42 generates the same feature matrix and coefficient direction at both signal strengths. A smaller coefficient norm produces probabilities closer to 0.5, while a larger norm produces probabilities closer to 0 or 1.
+The binary labels are converted to $`y_i=2z_i-1`$ for the logistic objective. For each $`(n,d)`$ pair, data seed 42 generates the same feature matrix and coefficient direction at both signal strengths. A smaller coefficient norm produces probabilities closer to 0.5, while a larger norm produces probabilities closer to 0 or 1.
 
-Low Signal and High Signal refer to $\|\beta\|=1$ and $\|\beta\|=3$, respectively, not to the magnitude of NSR. The initial gradient NSR is measured at $w_0=0$:
+Low Signal and High Signal refer to $`\|\beta\|=1`$ and $`\|\beta\|=3`$, respectively, not to the magnitude of NSR. The initial gradient NSR is measured at $`w_0=0`$:
 
-$$
+```math
 \mathrm{NSR}_b(w_0)=\frac{V(w_0)/b}{\|g(w_0)\|^2}.
-$$
+```
 
-Changing signal strength can also change the initial gap and local curvature. Each scenario uses one fixed simulated dataset, and all settings have $d<n$.
+Changing signal strength can also change the initial gap and local curvature. Each scenario uses one fixed simulated dataset, and all settings have $`d<n`$.
 
 ### 3.2 Common Settings and Calibration
 
-All runs use $b=64$, $\lambda=10^{-3}$, zero initialization, uniform sampling with replacement, a 50-pass budget, and target accuracy $\epsilon=10^{-4}$. Diagnostics occur approximately every quarter pass of SGD work, using $q=256$ component gradients and a three-check window.
+All runs use $`b=64`$, $`\lambda=10^{-3}`$, zero initialization, uniform sampling with replacement, a 50-pass budget, and target accuracy $`\epsilon=10^{-4}`$. Diagnostics occur approximately every quarter pass of SGD work, using $`q=256`$ component gradients and a three-check window.
 
-1. **Learning rate calibration.** Seeds 901–902 select SGD parameters $\alpha_0\in\{0.05,0.1,0.2\}$ and $\gamma\in\{0,0.1\}$, and SVRG step size $\eta\in\{0.05,0.1,0.2,0.4\}$. Candidates are ranked by the mean final objective gap under a five-pass budget. Runs continue after reaching the target; divergent candidates receive infinite scores.
-2. **Switching calibration.** With the selected learning rates fixed, seeds 401–405 select $k\in\mathcal K$ and $r\in\{0.25,0.5,1,2,4,8,16,32,64,128,256,512\}$. Selection first maximizes target hits and then minimizes the mean first-hit cost among successful runs. Ties follow candidate order.
+1. **Learning rate calibration.** Seeds 901–902 select SGD parameters $`\alpha_0\in\{0.05,0.1,0.2\}`$ and $`\gamma\in\{0,0.1\}`$, and SVRG step size $`\eta\in\{0.05,0.1,0.2,0.4\}`$. Candidates are ranked by the mean final objective gap under a five-pass budget. Runs continue after reaching the target; divergent candidates receive infinite scores.
+2. **Switching calibration.** With the selected learning rates fixed, seeds 401–405 select $`k\in\mathcal K`$ and $`r\in\{0.25,0.5,1,2,4,8,16,32,64,128,256,512\}`$. Selection first maximizes target hits and then minimizes the mean first-hit cost among successful runs. Ties follow candidate order.
 3. **Evaluation.** Seeds 601–608 evaluate the five methods with the calibrated parameters locked. The Grid Oracle remains a retrospective, seed-specific benchmark.
 
 Calibration is performed separately for each scenario. All methods in a scenario share the selected SGD and SVRG learning rates, and the underlying dataset remains fixed across calibration and evaluation seeds. Shared SGD paths and SVRG continuations are reused during calibration. Direct online execution verifies the cached scores for the selected threshold on all five calibration seeds. Numerical checks also verify gradients, reference-solution accuracy, the correction identity, and cost accounting.
@@ -206,11 +206,11 @@ Gradient and reference solution checks passed.
 
 ### Interpretation of Simulation Settings
 
-**Initial NSR.** For all four $(n,d)$ pairs, Low Signal has a higher initial NSR than High Signal. Increasing $d$ from 50 to 200 also increases the initial NSR at each fixed sample size and signal strength.
+**Initial NSR.** For all four $`(n,d)`$ pairs, Low Signal has a higher initial NSR than High Signal. Increasing $`d`$ from 50 to 200 also increases the initial NSR at each fixed sample size and signal strength.
 
 **Initial gap and condition number.** High Signal has a larger initial gap and a larger Hessian condition number at the reference solution in every matched pair. The scenarios therefore differ in more than initial gradient noise alone.
 
-**Numerical validation.** All eight scenarios pass the gradient and reference-solution checks. The reference objective-error bound is below $10^{-12}$, well below the target gap of $10^{-4}$.
+**Numerical validation.** All eight scenarios pass the gradient and reference-solution checks. The reference objective-error bound is below $`10^{-12}`$, well below the target gap of $`10^{-4}`$.
 
 ```text
 Calibrated n2000_d50_LowSignal
@@ -335,9 +335,9 @@ Calibrated n10000_d200_HighSignal
 
 ### Interpretation of Calibration Results
 
-**Learning rates.** High Signal selects a larger initial SGD step size than Low Signal in each $(n,d)$ pair. Some large-sample scenarios select smaller SVRG step sizes.
+**Learning rates.** High Signal selects a larger initial SGD step size than Low Signal in each $`(n,d)`$ pair. Some large-sample scenarios select smaller SVRG step sizes.
 
-**Fixed switching.** The selected switch times range from about 0.25 to 10 SGD passes. Both $n=2000$ High Signal scenarios select the upper end of the candidate grid, so later switches might have lower costs but are not tested.
+**Fixed switching.** The selected switch times range from about 0.25 to 10 SGD passes. Both $`n=2000`$ High Signal scenarios select the upper end of the candidate grid, so later switches might have lower costs but are not tested.
 
 **Corrected NSR.** Every candidate threshold reaches the target on all five calibration seeds in every scenario. Selected thresholds range from 0.25 to 256, with ties in some scenarios. The columns `calibration_hits` and `calibration_mean` refer to the selected Corrected NSR policy. These parameters remain fixed during evaluation.
 
@@ -345,7 +345,7 @@ Calibrated n10000_d200_HighSignal
 
 ### 4.1 Evaluation Metrics
 
-The five methods are compared on evaluation seeds 601–608 with the calibrated parameters fixed. A run succeeds when its objective gap first falls to $10^{-4}$ or below. The first-hit cost includes online diagnostics and is measured in equivalent gradient passes.
+The five methods are compared on evaluation seeds 601–608 with the calibrated parameters fixed. A run succeeds when its objective gap first falls to $`10^{-4}`$ or below. The first-hit cost includes online diagnostics and is measured in equivalent gradient passes.
 
 - **Target hits:** Number of successful runs out of eight within the 50-pass budget.
 - **Mean, median, and SD:** First-hit cost statistics among successful runs.
@@ -355,9 +355,9 @@ The five methods are compared on evaluation seeds 601–608 with the calibrated 
 
 Corrected NSR is compared separately with Tuned Fixed, Grid Oracle, and pure SVRG on seeds for which both methods reach the target. For each pair,
 
-$$
+```math
 \Delta P_s=P_s^{\mathrm{NSR}}-P_s^{\mathrm{reference}}.
-$$
+```
 
 Negative differences favor Corrected NSR; positive differences favor the reference method. Wins and mean paired differences summarize these comparisons.
 
@@ -386,9 +386,9 @@ Evaluated n10000_d200_HighSignal
 | n2000_d50_HighSignal | 50.0 | 23.3840 | 18.4050 | 18.3700 | 23.3330 |
 | n2000_d50_LowSignal | 50.0 | 6.9180 | 6.4820 | 6.1320 | 6.6400 |
 
-Entries are equivalent gradient passes; failures contribute the 50-pass budget. Tuned Fixed has a lower mean cost than Corrected NSR in all eight scenarios. Corrected NSR is less costly than pure SVRG in seven of eight scenarios. The exception is $n=2000$, $d=200$, Low Signal, where pure SVRG also costs less than Tuned Fixed.
+Entries are equivalent gradient passes; failures contribute the 50-pass budget. Tuned Fixed has a lower mean cost than Corrected NSR in all eight scenarios. Corrected NSR is less costly than pure SVRG in seven of eight scenarios. The exception is $`n=2000`$, $`d=200`$, Low Signal, where pure SVRG also costs less than Tuned Fixed.
 
-The mean cost differences between Corrected NSR and Tuned Fixed are relatively small at $n=10000$, but larger in the two $n=2000$ High Signal scenarios. Figure 1 examines whether these differences reflect diagnostic overhead or differences in optimization paths.
+The mean cost differences between Corrected NSR and Tuned Fixed are relatively small at $`n=10000`$, but larger in the two $`n=2000`$ High Signal scenarios. Figure 1 examines whether these differences reflect diagnostic overhead or differences in optimization paths.
 
 ### Table 6. Target hits out of eight evaluation runs
 
@@ -410,16 +410,16 @@ Table 6 reports target hits within 50 passes for each method and scenario. Pure 
 
 ![Figure 1](figures/logistic/figure_01.png)
 
-Each point compares Corrected NSR with Tuned Fixed on the same evaluation seed. Points below zero favor Corrected NSR. Across scenarios, mean additional cost ranges from 0.1580 to 7.2850 passes, with the largest differences in the two $n=2000$ High Signal scenarios.
+Each point compares Corrected NSR with Tuned Fixed on the same evaluation seed. Points below zero favor Corrected NSR. Across scenarios, mean additional cost ranges from 0.1580 to 7.2850 passes, with the largest differences in the two $`n=2000`$ High Signal scenarios.
 
 To separate diagnostic overhead from the remaining gradient-cost difference, write
 
-$$
+```math
 P_{\mathrm{NSR}}-P_{\mathrm{Fixed}}
 =P_{\mathrm{diag}}+(P_{\mathrm{NSR}}-P_{\mathrm{diag}}-P_{\mathrm{Fixed}}).
-$$
+```
 
-For $n=2000$, $d=50$, Low Signal, the optimization-path cost of Corrected NSR is lower than that of Tuned Fixed before diagnostic overhead is included. In both $n=2000$ High Signal scenarios, the remaining path cost is still higher after subtracting diagnostic cost. Monitoring overhead is therefore not the sole source of the cost gap.
+For $`n=2000`$, $`d=50`$, Low Signal, the optimization-path cost of Corrected NSR is lower than that of Tuned Fixed before diagnostic overhead is included. In both $`n=2000`$ High Signal scenarios, the remaining path cost is still higher after subtracting diagnostic cost. Monitoring overhead is therefore not the sole source of the cost gap.
 
 This is a decomposition of observed costs, not a new run with diagnostics removed; it does not change the switch time or the optimization path.
 
@@ -429,15 +429,15 @@ This is a decomposition of observed costs, not a new run with diagnostics remove
 
 The figure compares the sampled NSR diagnostic with full-data NSR and shows how its trigger aligns with the Grid Oracle switch for seed 601. The full-data curve uses the current iterate, whereas the corrected curve is a ratio of noise and signal estimates averaged over three checks at different iterates.
 
-Full-data NSR generally increases during early SGD, while the corrected estimates fluctuate substantially. In the $n=2000$, $d=200$, High Signal scenario, the corrected ratio crosses the threshold while full-data NSR is still below it, suggesting that diagnostic fluctuations may contribute to early switching. In the $n=10000$, $d=200$, Low Signal scenario, the Grid Oracle switches before the three-check window permits an NSR switch, illustrating a structural delay.
+Full-data NSR generally increases during early SGD, while the corrected estimates fluctuate substantially. In the $`n=2000`$, $`d=200`$, High Signal scenario, the corrected ratio crosses the threshold while full-data NSR is still below it, suggesting that diagnostic fluctuations may contribute to early switching. In the $`n=10000`$, $`d=200`$, Low Signal scenario, the Grid Oracle switches before the three-check window permits an NSR switch, illustrating a structural delay.
 
-Gaps in the corrected curve occur before three checks are available or when the averaged signal is nonpositive. A small positive signal can produce a large ratio, and a nonpositive signal can still trigger a switch under the stated rule. Points after the online switch show the counterfactual pure-SGD diagnostic trajectory. The plotted range is extended when needed to include the switch markers. Full-data NSR uses a $10^{-12}$ denominator safeguard.
+Gaps in the corrected curve occur before three checks are available or when the averaged signal is nonpositive. A small positive signal can produce a large ratio, and a nonpositive signal can still trigger a switch under the stated rule. Points after the online switch show the counterfactual pure-SGD diagnostic trajectory. The plotted range is extended when needed to include the switch markers. Full-data NSR uses a $`10^{-12}`$ denominator safeguard.
 
 ### Figure 3. Objective gap against total gradient cost
 
 ![Figure 3](figures/logistic/figure_03.png)
 
-The curves show objective gap against cumulative gradient cost for seed 601. Total cost includes online checks but excludes objective scoring. Successful curves end at the first target hit; unsuccessful runs continue to the last update allowed by the budget. The objective gap is plotted on a log scale, with a positive floor of $10^{-15}$ for display only.
+The curves show objective gap against cumulative gradient cost for seed 601. Total cost includes online checks but excludes objective scoring. Successful curves end at the first target hit; unsuccessful runs continue to the last update allowed by the budget. The objective gap is plotted on a log scale, with a positive floor of $`10^{-15}`$ for display only.
 
 Pure SGD reduces the gap but does not reach the target in any of the eight scenarios within the budget. The four SVRG-based methods reach the target, with several overlapping Tuned Fixed and Grid Oracle paths. Tables 5 and 6 summarize all eight evaluation seeds rather than only the illustrative seed.
 
@@ -461,7 +461,7 @@ This supplementary table reports paired wins, diagnostic overhead, and mean actu
 
 - **Target attainment.** All four SVRG-based methods reach the target on every evaluation seed in all eight scenarios. Pure SGD has no hits within the 50-pass budget.
 - **Total cost.** Corrected NSR has a lower mean cost than pure SVRG in seven of eight scenarios, but a higher mean cost than Tuned Fixed in every scenario. The current online rule therefore offers no average cost advantage over the calibrated fixed switch in these experiments.
-- **Diagnostic cost.** Each check costs 0.128 passes at $n=2000$ and 0.0256 passes at $n=10000$. Monitoring can offset savings from a favorable optimization path, but the remaining path cost in some scenarios is also higher than that of Tuned Fixed.
+- **Diagnostic cost.** Each check costs 0.128 passes at $`n=2000`$ and 0.0256 passes at $`n=10000`$. Monitoring can offset savings from a favorable optimization path, but the remaining path cost in some scenarios is also higher than that of Tuned Fixed.
 - **Switch timing.** Both early and delayed switches relative to the Grid Oracle are observed. Fluctuating corrected signal estimates and the three-check window are plausible contributors. The experiments do not isolate their causal effects. The current NSR threshold rule does not consistently identify a cost-effective switch.
 - **Limitations and further work.** Each scenario uses one simulated dataset, and the eight evaluation seeds vary optimization and diagnostic sampling, not data generation. Learning rates, fixed switch times, and thresholds are calibrated separately for each scenario. Findings are conditional on these datasets, the candidate grids, target accuracy, and diagnostic design. Future work should evaluate independent data seeds, vary diagnostic sample size and check frequency, extend the switch-time grid where its upper bound is selected, and test threshold transfer across scenarios.
 
