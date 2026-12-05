@@ -35,7 +35,7 @@ The batch $`B=(i_1,\ldots,i_b)`$ is sampled uniformly with replacement, so $`\ma
 Since regularized logistic regression generally has no closed-form solution, L-BFGS-B (Byrd et al., 1995) computes a high-accuracy reference solution $`w_{\mathrm{ref}}`$. The objective gap is defined as
 
 ```math
-\operatorname{gap}(w)=f(w)-f_{\mathrm{ref}},
+\mathrm{gap}(w)=f(w)-f_{\mathrm{ref}},
 \qquad f_{\mathrm{ref}}=f(w_{\mathrm{ref}}).
 ```
 
@@ -80,11 +80,11 @@ A fixed-switch run starts with SGD and switches to SVRG after the prescribed $`k
 \tau_k=\frac{kb}{n}.
 ```
 
-Let $`k_c=\max\{1,\operatorname{round}(0.25n/b)\}`$ be the diagnostic interval in SGD updates. The candidate set is
+Let $`k_c=\max\{1,\mathrm{round}(0.25n/b)\}`$ be the diagnostic interval in SGD updates. The candidate set is
 
 ```math
-\mathcal{K}=\{jk_c:j\in\mathbb{N}_{+},\ jk_c\leq\operatorname{round}(3n/b)\}
-\cup\{\operatorname{round}(tn/b):t\in\{1,5,10\}\}.
+\mathcal{K}=\{jk_c:j\in\mathbb{N}_{+},\ jk_c\leq\mathrm{round}(3n/b)\}
+\cup\{\mathrm{round}(tn/b):t\in\{1,5,10\}\}.
 ```
 
 Calibration selects one candidate (see Section 3.2), which remains fixed during evaluation. This method incurs no online diagnostic cost. If SGD reaches the target before or at the scheduled switch, the run stops without switching.
@@ -165,7 +165,7 @@ The experiment uses all eight combinations of sample size $`n\in\{2000,10000\}`$
 
 ```math
 x_i\sim N(0,I_d),\qquad p_i=\frac{1}{1+\exp(-x_i^\top\beta)},
-\qquad z_i\mid x_i\sim\operatorname{Bernoulli}(p_i).
+\qquad z_i\mid x_i\sim\mathrm{Bernoulli}(p_i).
 ```
 
 The binary labels are converted to $`y_i=2z_i-1`$ for the logistic objective. For each $`(n,d)`$ pair, data seed 42 generates the same feature matrix and coefficient direction at both signal strengths. A smaller coefficient norm produces probabilities closer to 0.5, while a larger norm produces probabilities closer to 0 or 1.

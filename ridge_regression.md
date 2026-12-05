@@ -18,7 +18,7 @@ Here $`w`$ is the coefficient vector and $`\lambda>0`$ controls regularization. 
 Let $`H=X^\top X/n+\lambda I`$ and $`h=X^\top y/n`$. The positive-definite matrix $`H`$ gives the unique solution $`Hw_*=h`$. We compute the objective gap using the identity
 
 ```math
-\operatorname{gap}(w)=f(w)-f(w_*)=\tfrac12(w-w_*)^\top H(w-w_*).
+\mathrm{gap}(w)=f(w)-f(w_*)=\tfrac12(w-w_*)^\top H(w-w_*).
 ```
 
 This avoids repeated full-data scoring and cancellation between nearby objective values. The reference solution and $`H`$ support offline evaluation. SVRG still computes each full gradient directly from $`X,y`$ and pays $`n`$ component gradient evaluations.
@@ -43,7 +43,7 @@ v_t=g_{B_t}(w_t)-g_{B_t}(\widetilde w)+g(\widetilde w),
 The same batch enters both sample gradients. Each round has at most $`\lceil n/b\rceil`$ inner updates, with its final iterate serving as the next reference point.
 
 ### 2.2 Fixed switch
-Let $`k_c=\operatorname{round}(0.25n/b)`$. The candidate set $`\mathcal K`$ contains every $`k_c`$ updates through approximately three passes, together with $`\operatorname{round}(tn/b)`$ for $`t\in\{1,5,10\}`$. Switching follows a complete batch, at
+Let $`k_c=\mathrm{round}(0.25n/b)`$. The candidate set $`\mathcal K`$ contains every $`k_c`$ updates through approximately three passes, together with $`\mathrm{round}(tn/b)`$ for $`t\in\{1,5,10\}`$. Switching follows a complete batch, at
 
 ```math
 \tau_k=kb/n.
@@ -84,7 +84,7 @@ Calibration selects $`r`$. The two component estimates are unbiased at fixed $`w
 For seed $`s`$, let $`T_s(k)`$ be the total first-hit cost of switching at candidate $`k`$, with failures assigned $`+\infty`$. The oracle selects
 
 ```math
-k_s^{\rm oracle}=\arg\min_{k\in\mathcal K}T_s(k).
+k_s^{\mathrm{oracle}}=\arg\min_{k\in\mathcal K}T_s(k).
 ```
 
 Candidates branch from a shared SGD path. The reported cost belongs to the selected branch; searching other branches is offline evaluation work. The oracle is optimal only within this candidate set.
@@ -93,7 +93,7 @@ Candidates branch from a shared SGD path. The reported cost belongs to the selec
 An SGD update costs $`b`$, a full SVRG gradient costs $`n`$, an SVRG inner update costs $`2b`$, and every online check costs $`q`$. Total equivalent passes are
 
 ```math
-P=(C_{\rm SGD}+C_{\rm SVRG}+C_{\rm diag})/n.
+P=(C_{\mathrm{SGD}}+C_{\mathrm{SVRG}}+C_{\mathrm{diag}})/n.
 ```
 
 Online checks are charged even when no switch follows. Updates and diagnostics use independent random streams; SVRG starts from seed + 1 across branches. Offline SGD diagnostics do not alter updates or enter baseline costs. A check is skipped if the remaining budget cannot cover it, a full gradient, and one SVRG update.
